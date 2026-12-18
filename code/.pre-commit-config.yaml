@@ -1,0 +1,18 @@
+repos:
+  - repo: local
+    hooks:
+      - id: analysis
+        name: Check section analysis
+        entry: ruff check --config code/pyproject.toml
+        language: system
+        types: [python]
+      - id: format
+        name: Inspect formatting
+        entry: black --check --config code/pyproject.toml
+        language: system
+        types: [python]
+      - id: imports
+        name: Inspect import order
+        entry: isort --check-only --settings-path code/pyproject.toml
+        language: system
+        types: [python]

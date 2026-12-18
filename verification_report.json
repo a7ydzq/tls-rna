@@ -1,0 +1,318 @@
+{
+  "status": "PARTIALLY_VERIFIED",
+  "paper_sha256": "e81622196cddfbd86e6398b9431010e737a3a56f226100534bd5eb54b6683e2c",
+  "scope": "Retrospective RNA study and accession audits. All empirical results below use the public inputs. The optimizer control is a separate software check.",
+  "review_1": {
+    "article": "22 pages including Appendix A. Table 1 and Figures 1–5 were reviewed against the stated methods and evidence boundary.",
+    "claims": {
+      "PASS": 22,
+      "NOT_RUN": 1,
+      "FAIL": 1
+    },
+    "mapping": "claim_to_code.json",
+    "strict_in_tissue_agreement": {
+      "status": "FAIL",
+      "paper": {
+        "tls": 390,
+        "non_tls": 18153,
+        "missing_rows": 839
+      },
+      "observed": {
+        "tls": 389,
+        "non_tls": 18145,
+        "no_row": 848,
+        "blank": 1,
+        "off_tissue_rows": 9
+      },
+      "explanation": "GSM5924043 has one TLS and eight non-TLS rows with tissue flag zero. File totals recover the published fraction. All nine barcodes are absent from the filtered H5 matrix."
+    },
+    "file_count_agreement": {
+      "status": "PASS",
+      "observed": {
+        "tls": 390,
+        "non_tls": 18153,
+        "denominator": 18543,
+        "prevalence": 0.021032195437631452,
+        "blank": 1,
+        "tissue_minus_rows": 839,
+        "spot_interval": [
+          0.019015298161452657,
+          0.023201172864060336
+        ]
+      }
+    },
+    "greedy_pairs": 53,
+    "theorem_ceiling": 105,
+    "additional_maximum_matching": 54,
+    "settings": "study.json and observations/settings.json",
+    "reported_training": "No fitted predictor in the completed analysis. No target loss, training split or optimizer is specified."
+  },
+  "input_checks": {
+    "status": "PASS",
+    "provider_records": 14,
+    "retrieved_sample_files": 162,
+    "checked_urls": 176,
+    "filtered_matrices": 43,
+    "registered_download_bytes": 713142449,
+    "paired_and_spatial_files": 49,
+    "paired_and_spatial_bytes": 57859519,
+    "checks": "Series title, sample identity, inventory sizes, compressed digests, HDF5 contents, labels, coordinates, Zenodo record identity and license metadata.",
+    "renal": {
+      "matrix_table": "observations/renal_matrices.tsv",
+      "matrices_by_series": {
+        "GSE273952": 19,
+        "GSE175540": 24
+      },
+      "matching_columns_before_overlap_removal": 149578,
+      "maturity_sections": [
+        "P_1",
+        "P_3",
+        "P_8",
+        "P_14",
+        "P_16"
+      ],
+      "maturity_series_zero_depth_by_section": {
+        "P_15": 11,
+        "P_16": 79,
+        "P_17": 2,
+        "P_19": 7
+      },
+      "duplicate_pairs_with_equal_matrix_digest": 11,
+      "off_tissue_rows_absent_from_filtered_matrices": {
+        "GSM5924043": 9
+      },
+      "rule": "The original overlap rule uses position digest and matrix size. Matrix content is checked separately."
+    },
+    "GSE271675": {
+      "primary_samples": 27,
+      "excluded_samples": 11,
+      "excluded_nuclei": 88132,
+      "nuclei": 194824,
+      "registered_specimens": 38
+    },
+    "GSE278936": {
+      "listed": 41985,
+      "tissue": 41985,
+      "shared": 41985,
+      "extra": 0,
+      "missing": 0,
+      "repeated": 0,
+      "sections": 17,
+      "concordant_sections": 17
+    }
+  },
+  "review_2": {
+    "pytest": {
+      "status": "PASS",
+      "counts": {
+        "PASS": 42
+      },
+      "suites": {
+        "test_field_validation": 11,
+        "test_geo_intake": 6,
+        "test_observed_contrasts": 7,
+        "test_registry": 3,
+        "test_renal_gradients": 3,
+        "test_series": 5,
+        "test_study": 7
+      }
+    },
+    "independent_methods": [
+      "SciPy sparse CSC library sums and RNA normalization",
+      "Explicit pairwise wins, ties and centered sums of squares",
+      "Euclidean grid search and sparse connected components",
+      "Maximum-weight assignment on the five observed eligibility graphs",
+      "Set-union replay of budget decisions and per-draw denominators",
+      "Alternate annotation fields and barcode set counts",
+      "Finite-difference gradients and continuous versus restored momentum updates",
+      "Filtered matrix barcodes compared as sets with in-tissue positions. Library depth checked using independent sparse operations."
+    ],
+    "control": {
+      "status": "PASS",
+      "observed": {
+        "scope": "Engineering control only. Within-section ranking on the matching covariates.",
+        "settings": {
+          "seed": 37,
+          "steps": 2,
+          "learning_rate": 0.125,
+          "momentum": 0.5,
+          "section": 1
+        },
+        "features": [
+          "lineage",
+          "log_depth"
+        ],
+        "batch_sha256": "a7efc035934cce50f7aaaadccb93cf4870fd0951800b0454fe2c94eb5150d119",
+        "shape": [
+          28,
+          25
+        ],
+        "cross_label_pairs": 700,
+        "updates": [
+          {
+            "step": 1,
+            "before": 0.6931471805599453,
+            "after": 0.6920913177201484,
+            "gradient": [
+              -0.0200697978724588,
+              0.0910178246974796
+            ],
+            "coefficients": [
+              0.00250872473405735,
+              -0.01137722808718495
+            ],
+            "change": 0.011650537272551048
+          },
+          {
+            "step": 2,
+            "before": 0.6920913177201484,
+            "after": 0.6906715013560161,
+            "gradient": [
+              -0.02006885538164454,
+              0.08574144985376037
+            ],
+            "coefficients": [
+              0.006271694023791592,
+              -0.02778352336249747
+            ],
+            "change": 0.016832304136279886
+          }
+        ],
+        "loss_after_reload": 0.6906715013560161
+      }
+    },
+    "replay": {
+      "status": "PASS",
+      "observed": {
+        "files": 32,
+        "tissue": 16662,
+        "pairs": 53,
+        "decisions": 2046,
+        "permutation_budget_evaluations": 7500,
+        "section_budget_methods": 165
+      }
+    },
+    "wheel": {
+      "status": "PASS",
+      "matching_study_files": 32,
+      "observed": "Built and locally installed a wheel without resolving new dependencies. Executed audit, study, control, compare and reconcile using the installed command."
+    },
+    "format_and_types": {
+      "ruff": "PASS",
+      "black": "PASS",
+      "isort": "PASS",
+      "mypy_strict_package_and_integrity_tool": "PASS"
+    },
+    "figures": {
+      "status": "PASS",
+      "count": 4,
+      "scope": "Rendered figures match the previous analysis of the same GEO inputs byte for byte."
+    },
+    "local_import": {
+      "status": "PASS",
+      "verified_individual_files": 162
+    }
+  },
+  "numerical_comparison": {
+    "status": "PASS",
+    "files": 32,
+    "cells": 242,
+    "differences": 0,
+    "groups": {
+      "table2": {
+        "PASS": 54
+      },
+      "table3": {
+        "PASS": 30
+      },
+      "table4": {
+        "PASS": 55
+      },
+      "table5": {
+        "PASS": 60
+      },
+      "contrasts": {
+        "PASS": 30
+      },
+      "donor_counts": {
+        "PASS": 5
+      },
+      "omissions": {
+        "PASS": 6
+      },
+      "independent_units": {
+        "PASS": 2
+      }
+    }
+  },
+  "limits": [
+    {
+      "status": "BLOCKED",
+      "check": "Reviewers' original per-file SHA-256 comparison",
+      "reason": "Original digest list was not supplied."
+    },
+    {
+      "status": "BLOCKED",
+      "check": "Reviewers' archived test suite and exact implementation comparison",
+      "reason": "The manuscript offers these materials on request."
+    },
+    {
+      "status": "BLOCKED",
+      "check": "Docker image build",
+      "reason": "No Docker executable available."
+    },
+    {
+      "status": "NOT_RUN",
+      "check": "Conda installation"
+    },
+    {
+      "status": "NOT_RUN",
+      "check": "Proposed Figure 5 layers 1–4",
+      "reason": "Outside reported empirical scope."
+    }
+  ],
+  "test_cases": {
+    "test_raw_counts_with_scipy_csc": "PASS",
+    "test_raw_coordinate_and_label_join": "PASS",
+    "test_distance_graph_and_maximality": "PASS",
+    "test_direct_auc_and_group_variances": "PASS",
+    "test_spatial_components_in_euclidean_coordinates": "PASS",
+    "test_full_field_ranking_inputs": "PASS",
+    "test_all_deterministic_routes": "PASS",
+    "test_donor_totals_from_distinct_fields": "PASS",
+    "test_region_counts_from_section_membership": "PASS",
+    "test_primary_patch_decisions_on_measured_grid": "PASS",
+    "test_shared_permutations_on_original_coordinates": "PASS",
+    "test_all_filtered_matrices": "PASS",
+    "test_joint_overlap_and_h5_identity": "PASS",
+    "test_untreated_and_tumor_roster": "PASS",
+    "test_renal_file_roles_by_series": "PASS",
+    "test_local_import_of_spatial_files": "PASS",
+    "test_label_availability_at_each_tissue_site": "PASS",
+    "test_depth_quartiles_and_pooled_medians": "PASS",
+    "test_measured_gene_denominators": "PASS",
+    "test_rank_sums_and_observed_ties": "PASS",
+    "test_greedy_certificate_on_tissue": "PASS",
+    "test_pair_columns_and_signed_differences": "PASS",
+    "test_binary_interval_tail_probabilities": "PASS",
+    "test_independent_unit_resolution": "PASS",
+    "test_registry_consistency_with_accessions": "PASS",
+    "test_source_and_sample_digest_validation": "PASS",
+    "test_configuration_is_explicit": "PASS",
+    "test_updates_match_finite_differences": "PASS",
+    "test_restored_momentum_on_renal_section": "PASS",
+    "test_gradient_on_renal_counts": "PASS",
+    "test_selection_from_all_annotation_files": "PASS",
+    "test_two_part_overlap_keys": "PASS",
+    "test_binary_label_discrepancy": "PASS",
+    "test_spatial_concordance_is_per_section": "PASS",
+    "test_donor_strata": "PASS",
+    "test_recomputed_files_agree_with_observed": "PASS",
+    "test_read_only_comparison": "PASS",
+    "test_reconciliation_covers_every_visit": "PASS",
+    "test_weighting_requires_complete_sections": "PASS",
+    "test_omission_and_composition": "PASS",
+    "test_random_sampling_dispersion": "PASS",
+    "test_percentage_and_setting_adjustments_are_visible": "PASS"
+  }
+}

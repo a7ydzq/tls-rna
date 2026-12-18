@@ -1,0 +1,7 @@
+section	inspected	composite_inspected	sfl_hits	sfl_regions	immature_hits	immature_regions	regions	lineage_hits	composite_hits	eligible_spots	lineage_spots	composite_spots
+P-1	134	134	1	3	1	2	5	2	2	53	29	29
+P-3	382	382	1	1	4	8	9	5	8	155	103	109
+P-8	320	320	3	3	1	4	7	4	4	141	116	105
+P-14	358	358	3	3	3	14	17	6	6	212	80	83
+P-16	469	469	2	2	0	1	3	2	2	58	51	51
+All	1663	1663	10	12	9	29	41	19	22	619	379	377

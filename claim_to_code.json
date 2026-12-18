@@ -1,0 +1,1148 @@
+[
+  {
+    "id": "inventory",
+    "location": "Table 1, Fig. 1a, p. 16",
+    "claim": "Accessions by role. The four background records contribute no observations.",
+    "targets": [
+      {
+        "file": "code/follicle_review/sources.py",
+        "symbols": [
+          "catalog",
+          "inspect_assets"
+        ],
+        "lines": {
+          "catalog": [
+            162,
+            201
+          ],
+          "inspect_assets": [
+            252,
+            263
+          ]
+        }
+      },
+      {
+        "file": "code/follicle_review/catalogue_audit.py",
+        "symbols": [
+          "validate_series",
+          "inspect_metadata",
+          "record_metadata"
+        ],
+        "lines": {
+          "validate_series": [
+            87,
+            137
+          ],
+          "inspect_metadata": [
+            195,
+            221
+          ],
+          "record_metadata": [
+            140,
+            154
+          ]
+        }
+      },
+      {
+        "file": "code/follicle_review/local_geo.py",
+        "symbols": [
+          "import_files",
+          "select_archive"
+        ],
+        "lines": {
+          "import_files": [
+            46,
+            84
+          ],
+          "select_archive": [
+            16,
+            43
+          ]
+        }
+      }
+    ],
+    "tests": [
+      "test_registry_consistency_with_accessions",
+      "test_renal_file_roles_by_series",
+      "test_local_import_of_spatial_files"
+    ],
+    "artifacts": [
+      "source_review.json",
+      "inputs.json",
+      "dataset_urls.txt"
+    ],
+    "status": "PASS",
+    "test_files": [
+      "code/checks/test_geo_intake.py",
+      "code/checks/test_registry.py"
+    ]
+  },
+  {
+    "id": "selection",
+    "location": "§2.1 lines 65–70, §3.1, Fig. 1b",
+    "claim": "Both maturity labels within a renal section. Keep blanks distinct from absent annotations.",
+    "targets": [
+      {
+        "file": "code/follicle_review/renal.py",
+        "symbols": [
+          "screen",
+          "retention",
+          "Cohort"
+        ],
+        "lines": {
+          "screen": [
+            30,
+            31
+          ],
+          "retention": [
+            56,
+            67
+          ],
+          "Cohort": [
+            12,
+            27
+          ]
+        }
+      },
+      {
+        "file": "code/follicle_review/visium.py",
+        "symbols": [
+          "read_section",
+          "read_labels"
+        ],
+        "lines": {
+          "read_section": [
+            179,
+            193
+          ],
+          "read_labels": [
+            137,
+            153
+          ]
+        }
+      }
+    ],
+    "tests": [
+      "test_selection_from_all_annotation_files",
+      "test_label_availability_at_each_tissue_site"
+    ],
+    "artifacts": [
+      "observations/maturity_census.tsv",
+      "observations/cohorts.json",
+      "observations/renal_matrices.tsv"
+    ],
+    "status": "PASS",
+    "test_files": [
+      "code/checks/test_geo_intake.py",
+      "code/checks/test_series.py"
+    ]
+  },
+  {
+    "id": "overlap",
+    "location": "§2.1 lines 71–76, §3.4",
+    "claim": "Match decompressed coordinate digest and filtered matrix byte count, preserving the maturity series.",
+    "targets": [
+      {
+        "file": "code/follicle_review/renal.py",
+        "symbols": [
+          "overlap",
+          "secondary"
+        ],
+        "lines": {
+          "overlap": [
+            96,
+            113
+          ],
+          "secondary": [
+            116,
+            187
+          ]
+        }
+      }
+    ],
+    "tests": [
+      "test_two_part_overlap_keys",
+      "test_joint_overlap_and_h5_identity"
+    ],
+    "artifacts": [
+      "observations/overlap.tsv",
+      "observations/cohorts.json",
+      "observations/renal_matrices.tsv"
+    ],
+    "status": "PASS",
+    "test_files": [
+      "code/checks/test_geo_intake.py",
+      "code/checks/test_series.py"
+    ]
+  },
+  {
+    "id": "binary",
+    "location": "§2.1, §2.4, Fig. 1b",
+    "claim": "Only explicit binary labels after overlap removal and dual-label selection. Clopper–Pearson describes spots only.",
+    "targets": [
+      {
+        "file": "code/follicle_review/statistics.py",
+        "symbols": [
+          "exact_interval"
+        ],
+        "lines": {
+          "exact_interval": [
+            64,
+            70
+          ]
+        }
+      },
+      {
+        "file": "code/follicle_review/renal.py",
+        "symbols": [
+          "secondary"
+        ],
+        "lines": {
+          "secondary": [
+            116,
+            187
+          ]
+        }
+      }
+    ],
+    "tests": [
+      "test_binary_label_discrepancy",
+      "test_binary_interval_tail_probabilities"
+    ],
+    "artifacts": [
+      "observations/cohorts.json",
+      "observations/overlap.tsv"
+    ],
+    "status": "PASS",
+    "test_files": [
+      "code/checks/test_observed_contrasts.py",
+      "code/checks/test_series.py"
+    ]
+  },
+  {
+    "id": "donor",
+    "location": "Table 1, Fig. 1c, §§2.4,3.4",
+    "claim": "Primary tumors only. Count broad and concordant annotations and inverse squared share concentration.",
+    "targets": [
+      {
+        "file": "code/follicle_review/reference.py",
+        "symbols": [
+          "count_nuclei",
+          "concentration"
+        ],
+        "lines": {
+          "count_nuclei": [
+            49,
+            101
+          ],
+          "concentration": [
+            43,
+            46
+          ]
+        }
+      },
+      {
+        "file": "code/follicle_review/catalogue_audit.py",
+        "symbols": [
+          "prostate_specimens"
+        ],
+        "lines": {
+          "prostate_specimens": [
+            75,
+            84
+          ]
+        }
+      },
+      {
+        "file": "code/follicle_review/sources.py",
+        "symbols": [
+          "SpecimenRoster"
+        ],
+        "lines": {
+          "SpecimenRoster": [
+            119,
+            134
+          ]
+        }
+      }
+    ],
+    "tests": [
+      "test_donor_totals_from_distinct_fields",
+      "test_donor_strata",
+      "test_untreated_and_tumor_roster"
+    ],
+    "artifacts": [
+      "observations/donor_counts.tsv",
+      "observations/cohorts.json",
+      "observations/cohorts.png",
+      "inputs.json"
+    ],
+    "status": "PASS",
+    "test_files": [
+      "code/checks/test_field_validation.py",
+      "code/checks/test_geo_intake.py",
+      "code/checks/test_series.py"
+    ]
+  },
+  {
+    "id": "coordinates",
+    "location": "Table 1, §3.4",
+    "claim": "Test a barcode bijection for each untreated primary section.",
+    "targets": [
+      {
+        "file": "code/follicle_review/reference.py",
+        "symbols": [
+          "align_prostate"
+        ],
+        "lines": {
+          "align_prostate": [
+            104,
+            125
+          ]
+        }
+      },
+      {
+        "file": "code/follicle_review/visium.py",
+        "symbols": [
+          "alignment"
+        ],
+        "lines": {
+          "alignment": [
+            164,
+            176
+          ]
+        }
+      }
+    ],
+    "tests": [
+      "test_spatial_concordance_is_per_section",
+      "test_untreated_and_tumor_roster"
+    ],
+    "artifacts": [
+      "observations/coordinate_pairs.tsv"
+    ],
+    "status": "PASS",
+    "test_files": [
+      "code/checks/test_geo_intake.py",
+      "code/checks/test_series.py"
+    ]
+  },
+  {
+    "id": "scores",
+    "location": "§2.2 lines 78–89, §4.2",
+    "claim": "Matrix-order join. log1p(10000 x / total RNA). Mean over present members of six gene sets, retaining shared MKI67.",
+    "targets": [
+      {
+        "file": "code/follicle_review/counts.py",
+        "symbols": [
+          "read_counts",
+          "score_panels"
+        ],
+        "lines": {
+          "read_counts": [
+            114,
+            143
+          ],
+          "score_panels": [
+            146,
+            163
+          ]
+        }
+      },
+      {
+        "file": "code/follicle_review/visium.py",
+        "symbols": [
+          "attach"
+        ],
+        "lines": {
+          "attach": [
+            196,
+            206
+          ]
+        }
+      },
+      {
+        "file": "code/follicle_review/counts.py",
+        "symbols": [
+          "read_sparse_block",
+          "row_lookup"
+        ],
+        "lines": {
+          "read_sparse_block": [
+            88,
+            111
+          ],
+          "row_lookup": [
+            68,
+            85
+          ]
+        }
+      },
+      {
+        "file": "code/follicle_review/protocol.py",
+        "symbols": [
+          "read_protocol"
+        ],
+        "lines": {
+          "read_protocol": [
+            90,
+            95
+          ]
+        }
+      }
+    ],
+    "tests": [
+      "test_raw_counts_with_scipy_csc",
+      "test_raw_coordinate_and_label_join",
+      "test_measured_gene_denominators",
+      "test_configuration_is_explicit"
+    ],
+    "artifacts": [
+      "observations/panels.tsv",
+      "observations/visits.tsv"
+    ],
+    "status": "PASS",
+    "test_files": [
+      "code/checks/test_field_validation.py",
+      "code/checks/test_observed_contrasts.py",
+      "code/checks/test_registry.py"
+    ]
+  },
+  {
+    "id": "auc",
+    "location": "§2.2 lines 90–93, Fig. 3a",
+    "claim": "SFL wins plus half ties over all opposite-label pairs, per panel and section.",
+    "targets": [
+      {
+        "file": "code/follicle_review/statistics.py",
+        "symbols": [
+          "auroc"
+        ],
+        "lines": {
+          "auroc": [
+            27,
+            33
+          ]
+        }
+      }
+    ],
+    "tests": [
+      "test_rank_sums_and_observed_ties",
+      "test_direct_auc_and_group_variances"
+    ],
+    "artifacts": [
+      "observations/contrasts.tsv",
+      "observations/contrasts.png",
+      "numerical_comparison.tsv"
+    ],
+    "status": "PASS",
+    "test_files": [
+      "code/checks/test_field_validation.py",
+      "code/checks/test_observed_contrasts.py"
+    ]
+  },
+  {
+    "id": "caliper",
+    "location": "§2.2 lines 94–101, Fig. 3b, Table 2",
+    "claim": "Mean and sample SD over both labels for B lineage and log10(1+UMI). Euclidean distance at most 0.2. Stable input order and no reuse.",
+    "targets": [
+      {
+        "file": "code/follicle_review/matching.py",
+        "symbols": [
+          "eligible",
+          "greedy"
+        ],
+        "lines": {
+          "eligible": [
+            100,
+            120
+          ],
+          "greedy": [
+            123,
+            133
+          ]
+        }
+      },
+      {
+        "file": "code/follicle_review/matching.py",
+        "symbols": [
+          "match"
+        ],
+        "lines": {
+          "match": [
+            174,
+            184
+          ]
+        }
+      }
+    ],
+    "tests": [
+      "test_distance_graph_and_maximality",
+      "test_pair_columns_and_signed_differences"
+    ],
+    "artifacts": [
+      "observations/support.tsv",
+      "observations/matching.tsv",
+      "observations/table2.tsv"
+    ],
+    "status": "PASS",
+    "test_files": [
+      "code/checks/test_field_validation.py",
+      "code/checks/test_observed_contrasts.py"
+    ]
+  },
+  {
+    "id": "bound",
+    "location": "Appendix A, Theorem 1, Eq. (1), Table 2",
+    "claim": "k ≤ m ≤ min(s,i,2k) within each section. Sum ceilings, never identify a ceiling with an attained maximum.",
+    "targets": [
+      {
+        "file": "code/follicle_review/matching.py",
+        "symbols": [
+          "certificate"
+        ],
+        "lines": {
+          "certificate": [
+            136,
+            158
+          ]
+        }
+      },
+      {
+        "file": "code/follicle_review/matching.py",
+        "symbols": [
+          "check_maximum"
+        ],
+        "lines": {
+          "check_maximum": [
+            161,
+            171
+          ]
+        }
+      }
+    ],
+    "tests": [
+      "test_greedy_certificate_on_tissue",
+      "test_distance_graph_and_maximality"
+    ],
+    "artifacts": [
+      "observations/support.tsv",
+      "observations/table2.tsv"
+    ],
+    "status": "PASS",
+    "finding": "Maximum cardinality is an independent diagnostic and is not the theorem ceiling.",
+    "test_files": [
+      "code/checks/test_field_validation.py",
+      "code/checks/test_observed_contrasts.py"
+    ]
+  },
+  {
+    "id": "depth",
+    "location": "§3.1, Fig. 2a,b, Table 2",
+    "claim": "Per-class counts, depth quartiles, median ratios, pooled medians and section sums.",
+    "targets": [
+      {
+        "file": "code/follicle_review/contrasts.py",
+        "symbols": [
+          "describe",
+          "pooled"
+        ],
+        "lines": {
+          "describe": [
+            99,
+            120
+          ],
+          "pooled": [
+            123,
+            126
+          ]
+        }
+      },
+      {
+        "file": "code/follicle_review/contrasts.py",
+        "symbols": [
+          "Profile"
+        ],
+        "lines": {
+          "Profile": [
+            32,
+            81
+          ]
+        }
+      }
+    ],
+    "tests": [
+      "test_depth_quartiles_and_pooled_medians",
+      "test_read_only_comparison",
+      "test_recomputed_files_agree_with_observed"
+    ],
+    "artifacts": [
+      "observations/depth.tsv",
+      "observations/table2.tsv",
+      "observations/design.png"
+    ],
+    "status": "PASS",
+    "test_files": [
+      "code/checks/test_observed_contrasts.py",
+      "code/checks/test_study.py"
+    ]
+  },
+  {
+    "id": "balance",
+    "location": "§2.4, §3.2, Fig. 3c,d, Table 3",
+    "claim": "SFL minus immature raw and standardized differences, full and rematched denominators. Undefined when within-group spread vanishes.",
+    "targets": [
+      {
+        "file": "code/follicle_review/statistics.py",
+        "symbols": [
+          "difference"
+        ],
+        "lines": {
+          "difference": [
+            45,
+            61
+          ]
+        }
+      },
+      {
+        "file": "code/follicle_review/contrasts.py",
+        "symbols": [
+          "compare"
+        ],
+        "lines": {
+          "compare": [
+            84,
+            96
+          ]
+        }
+      }
+    ],
+    "tests": [
+      "test_direct_auc_and_group_variances",
+      "test_pair_columns_and_signed_differences"
+    ],
+    "artifacts": [
+      "observations/table3.tsv",
+      "observations/contrasts.tsv"
+    ],
+    "status": "PASS",
+    "test_files": [
+      "code/checks/test_field_validation.py",
+      "code/checks/test_observed_contrasts.py"
+    ]
+  },
+  {
+    "id": "regions",
+    "location": "§2.3 lines 102–111, §3.1, Fig. 2a",
+    "claim": "Same-label six-neighbor components with size at least three. Patches span tissue boundaries between labels.",
+    "targets": [
+      {
+        "file": "code/follicle_review/lattice.py",
+        "symbols": [
+          "neighborhoods",
+          "components"
+        ],
+        "lines": {
+          "neighborhoods": [
+            55,
+            68
+          ],
+          "components": [
+            116,
+            146
+          ]
+        }
+      }
+    ],
+    "tests": [
+      "test_spatial_components_in_euclidean_coordinates",
+      "test_region_counts_from_section_membership"
+    ],
+    "artifacts": [
+      "observations/regions.tsv",
+      "observations/reached.tsv"
+    ],
+    "status": "PASS",
+    "test_files": [
+      "code/checks/test_field_validation.py"
+    ]
+  },
+  {
+    "id": "orders",
+    "location": "§2.3 lines 111–114,126–129, Table 4",
+    "claim": "Six panel means, two and three standardized panel sums, raster, random and all-target fraction including doublets. Matrix-order ties.",
+    "targets": [
+      {
+        "file": "code/follicle_review/inspection.py",
+        "symbols": [
+          "rankings"
+        ],
+        "lines": {
+          "rankings": [
+            26,
+            34
+          ]
+        }
+      }
+    ],
+    "tests": [
+      "test_full_field_ranking_inputs",
+      "test_all_deterministic_routes"
+    ],
+    "artifacts": [
+      "observations/by_section.tsv",
+      "observations/table4.tsv"
+    ],
+    "status": "PASS",
+    "test_files": [
+      "code/checks/test_field_validation.py"
+    ]
+  },
+  {
+    "id": "budget",
+    "location": "§2.3 lines 115–121, Fig. 4a,c",
+    "claim": "Floor of 5, 10, 20 percent of tissue. Only unseen spots count. Reject oversized patches and continue.",
+    "targets": [
+      {
+        "file": "code/follicle_review/inspection.py",
+        "symbols": [
+          "inspect"
+        ],
+        "lines": {
+          "inspect": [
+            57,
+            76
+          ]
+        }
+      },
+      {
+        "file": "code/follicle_review/reconciliation.py",
+        "symbols": [
+          "reconcile_decisions"
+        ],
+        "lines": {
+          "reconcile_decisions": [
+            131,
+            185
+          ]
+        }
+      }
+    ],
+    "tests": [
+      "test_all_deterministic_routes",
+      "test_primary_patch_decisions_on_measured_grid",
+      "test_percentage_and_setting_adjustments_are_visible"
+    ],
+    "artifacts": [
+      "observations/decisions.tsv",
+      "observations/visits.tsv",
+      "observations/review.png"
+    ],
+    "status": "PASS",
+    "test_files": [
+      "code/checks/test_field_validation.py",
+      "code/checks/test_study.py"
+    ]
+  },
+  {
+    "id": "recall",
+    "location": "§2.3 lines 122–126, §2.4, Tables 4–5, Fig. 4b,d",
+    "claim": "At least half for region hits. Eligible spots determine spot recall, all inspected determine precision. Both macro and pooled summaries.",
+    "targets": [
+      {
+        "file": "code/follicle_review/inspection.py",
+        "symbols": [
+          "measure"
+        ],
+        "lines": {
+          "measure": [
+            122,
+            133
+          ]
+        }
+      },
+      {
+        "file": "code/follicle_review/section_totals.py",
+        "symbols": [
+          "summarize",
+          "paired_hits"
+        ],
+        "lines": {
+          "summarize": [
+            43,
+            55
+          ],
+          "paired_hits": [
+            77,
+            105
+          ]
+        }
+      },
+      {
+        "file": "code/follicle_review/reconciliation.py",
+        "symbols": [
+          "reconcile_regions"
+        ],
+        "lines": {
+          "reconcile_regions": [
+            92,
+            128
+          ]
+        }
+      }
+    ],
+    "tests": [
+      "test_region_counts_from_section_membership",
+      "test_weighting_requires_complete_sections",
+      "test_reconciliation_covers_every_visit"
+    ],
+    "artifacts": [
+      "observations/table4.tsv",
+      "observations/table5.tsv",
+      "observations/weighting.tsv"
+    ],
+    "status": "PASS",
+    "test_files": [
+      "code/checks/test_field_validation.py",
+      "code/checks/test_study.py"
+    ]
+  },
+  {
+    "id": "permutations",
+    "location": "§2.4 lines 138–140, Table 4",
+    "claim": "500 NumPy default generator permutations per section. Seed 20261216 plus section number. Average within section first.",
+    "targets": [
+      {
+        "file": "code/follicle_review/inspection.py",
+        "symbols": [
+          "random_review"
+        ],
+        "lines": {
+          "random_review": [
+            173,
+            191
+          ]
+        }
+      },
+      {
+        "file": "code/follicle_review/reconciliation.py",
+        "symbols": [
+          "permutation_metrics"
+        ],
+        "lines": {
+          "permutation_metrics": [
+            239,
+            259
+          ]
+        }
+      }
+    ],
+    "tests": [
+      "test_shared_permutations_on_original_coordinates",
+      "test_random_sampling_dispersion"
+    ],
+    "artifacts": [
+      "observations/permutations.tsv",
+      "observations/random_diagnostics.tsv",
+      "observations/table4.tsv"
+    ],
+    "status": "PASS",
+    "test_files": [
+      "code/checks/test_field_validation.py",
+      "code/checks/test_study.py"
+    ]
+  },
+  {
+    "id": "omission",
+    "location": "§2.3, §3.3, §4.1, Table 5",
+    "claim": "Omit each section in turn and compare the two rankings at 10 percent. Preserve class composition and spot counts.",
+    "targets": [
+      {
+        "file": "code/follicle_review/section_totals.py",
+        "symbols": [
+          "influence",
+          "composition"
+        ],
+        "lines": {
+          "influence": [
+            108,
+            123
+          ],
+          "composition": [
+            126,
+            148
+          ]
+        }
+      }
+    ],
+    "tests": [
+      "test_omission_and_composition"
+    ],
+    "artifacts": [
+      "observations/omissions.tsv",
+      "observations/composition.tsv"
+    ],
+    "status": "PASS",
+    "test_files": [
+      "code/checks/test_study.py"
+    ]
+  },
+  {
+    "id": "resolution",
+    "location": "§2.4 lines 145–149, §3.4, Fig. 2c,d",
+    "claim": "Independent nonzero signs and Pearson critical value with Fisher-scale normal power.",
+    "targets": [
+      {
+        "file": "code/follicle_review/statistics.py",
+        "symbols": [
+          "sign_floor",
+          "detectable"
+        ],
+        "lines": {
+          "sign_floor": [
+            73,
+            76
+          ],
+          "detectable": [
+            97,
+            102
+          ]
+        }
+      },
+      {
+        "file": "code/follicle_review/statistics.py",
+        "symbols": [
+          "fisher_power",
+          "critical_r"
+        ],
+        "lines": {
+          "fisher_power": [
+            86,
+            94
+          ],
+          "critical_r": [
+            79,
+            83
+          ]
+        }
+      }
+    ],
+    "tests": [
+      "test_independent_unit_resolution"
+    ],
+    "artifacts": [
+      "observations/independent_units.tsv",
+      "observations/design.png"
+    ],
+    "status": "PASS",
+    "test_files": [
+      "code/checks/test_observed_contrasts.py"
+    ]
+  },
+  {
+    "id": "proposed",
+    "location": "§4.4, Fig. 5 layers 1–4",
+    "claim": "Proposed chromatin projection, abstention, PPO and recursive updates, donor holdouts and H1–H3 have no fitted results. Excluded from empirical comparisons.",
+    "targets": [],
+    "tests": [],
+    "artifacts": [
+      "study.json"
+    ],
+    "status": "NOT_RUN",
+    "scope": "Conceptual design. No trained projection, adaptive policy, outer-loop testing or deployment is claimed.",
+    "test_files": []
+  },
+  {
+    "id": "training_control",
+    "location": "Engineering verification only",
+    "claim": "Exercise differentiation on the observed RNA matching variables. No learned weights enter the descriptive study.",
+    "targets": [
+      {
+        "file": "code/follicle_review/control.py",
+        "symbols": [
+          "fit_control",
+          "restore"
+        ],
+        "lines": {
+          "fit_control": [
+            169,
+            191
+          ],
+          "restore": [
+            154,
+            166
+          ]
+        }
+      },
+      {
+        "file": "code/follicle_review/control.py",
+        "symbols": [
+          "PairScore",
+          "pair_loss",
+          "State",
+          "control_batch"
+        ],
+        "lines": {
+          "PairScore": [
+            70,
+            78
+          ],
+          "pair_loss": [
+            81,
+            84
+          ],
+          "State": [
+            88,
+            142
+          ],
+          "control_batch": [
+            55,
+            67
+          ]
+        }
+      }
+    ],
+    "tests": [
+      "test_gradient_on_renal_counts",
+      "test_updates_match_finite_differences",
+      "test_restored_momentum_on_renal_section"
+    ],
+    "artifacts": [
+      "verification_report.json",
+      "code/follicle_review/control.yaml"
+    ],
+    "status": "PASS",
+    "scope": "Engineering validation only.",
+    "test_files": [
+      "code/checks/test_renal_gradients.py"
+    ]
+  },
+  {
+    "id": "files",
+    "location": "p. 16 lines 312–315",
+    "claim": "Check the size of the paired and prostate file subset, and record independent SHA-256 digests. Original individual digests were unavailable.",
+    "targets": [
+      {
+        "file": "code/follicle_review/sources.py",
+        "symbols": [
+          "inspect_assets",
+          "paper_subset"
+        ],
+        "lines": {
+          "inspect_assets": [
+            252,
+            263
+          ],
+          "paper_subset": [
+            266,
+            276
+          ]
+        }
+      }
+    ],
+    "tests": [
+      "test_source_and_sample_digest_validation",
+      "test_all_filtered_matrices"
+    ],
+    "artifacts": [
+      "observations/file_audit.json",
+      "inputs.json",
+      "observations/renal_matrices.tsv"
+    ],
+    "status": "PASS",
+    "scope": "Aggregate bytes and local SHA-256 only. The original SHA-256 list remains unavailable.",
+    "test_files": [
+      "code/checks/test_geo_intake.py",
+      "code/checks/test_registry.py"
+    ]
+  },
+  {
+    "id": "alignment_difference",
+    "location": "§3.4 lines 201–205, Figure 1b",
+    "claim": "The six sections contain 390 TLS and 18,153 non-TLS in-tissue spots, with 839 positions missing annotation rows.",
+    "targets": [
+      {
+        "file": "code/follicle_review/renal.py",
+        "symbols": [
+          "secondary"
+        ],
+        "lines": {
+          "secondary": [
+            116,
+            187
+          ]
+        }
+      },
+      {
+        "file": "code/follicle_review/visium.py",
+        "symbols": [
+          "read_section",
+          "position_index"
+        ],
+        "lines": {
+          "read_section": [
+            179,
+            193
+          ],
+          "position_index": [
+            105,
+            129
+          ]
+        }
+      }
+    ],
+    "tests": [
+      "test_binary_label_discrepancy",
+      "test_all_filtered_matrices",
+      "test_label_availability_at_each_tissue_site"
+    ],
+    "artifacts": [
+      "observations/cohorts.json",
+      "observations/overlap.tsv",
+      "observations/renal_matrices.tsv"
+    ],
+    "status": "FAIL",
+    "finding": "Counting annotation records matches the reported totals. Nine records fall outside the tissue flag and are absent from the filtered H5 matrix, changing the denominator and the count of missing rows.",
+    "test_files": [
+      "code/checks/test_geo_intake.py",
+      "code/checks/test_series.py"
+    ]
+  },
+  {
+    "id": "renal_inputs",
+    "location": "§§2.1–2.2, Table 1. Additional engineering checks",
+    "claim": "Verify filtered counts, RNA depth and barcode membership for both complete renal series. Only label-eligible primary sections enter RNA comparisons.",
+    "targets": [
+      {
+        "file": "code/follicle_review/intake.py",
+        "symbols": [
+          "read_inputs",
+          "inspect_matrix"
+        ],
+        "lines": {
+          "read_inputs": [
+            60,
+            75
+          ],
+          "inspect_matrix": [
+            22,
+            57
+          ]
+        }
+      }
+    ],
+    "tests": [
+      "test_all_filtered_matrices",
+      "test_label_availability_at_each_tissue_site",
+      "test_renal_file_roles_by_series"
+    ],
+    "artifacts": [
+      "observations/renal_matrices.tsv",
+      "observations/file_audit.json"
+    ],
+    "status": "PASS",
+    "test_files": [
+      "code/checks/test_geo_intake.py"
+    ]
+  }
+]

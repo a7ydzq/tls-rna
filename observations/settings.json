@@ -1,0 +1,80 @@
+{
+  "factor": 10000,
+  "caliper": 0.2,
+  "minimum_region": 3,
+  "percentages": [
+    5,
+    10,
+    20
+  ],
+  "primary": 10,
+  "permutations": 500,
+  "seed": 20261216,
+  "alpha": 0.05,
+  "power": 0.8,
+  "panels": {
+    "lineage": [
+      "MS4A1",
+      "CD19",
+      "CD79A",
+      "CD79B",
+      "PAX5",
+      "CD22",
+      "BANK1",
+      "BLK",
+      "CD37"
+    ],
+    "organizer": [
+      "CXCL13",
+      "CR2",
+      "FCER2",
+      "LTB",
+      "CCL19",
+      "CCL21",
+      "PDPN"
+    ],
+    "germinal": [
+      "BCL6",
+      "AICDA",
+      "MKI67",
+      "RGS13",
+      "GCSAM",
+      "LMO2",
+      "S1PR2",
+      "MEF2B",
+      "CD83",
+      "CD86"
+    ],
+    "helper": [
+      "CXCR5",
+      "ICOS",
+      "PDCD1",
+      "SH2D1A",
+      "IL21"
+    ],
+    "plasma": [
+      "MZB1",
+      "SDC1",
+      "XBP1",
+      "JCHAIN",
+      "IGHG1",
+      "DERL3",
+      "PRDM1"
+    ],
+    "proliferation": [
+      "MKI67",
+      "TOP2A",
+      "E2F1",
+      "PCNA",
+      "MCM2"
+    ]
+  },
+  "defaults": {
+    "interval_level": 0.95,
+    "random_budget_order": "shared",
+    "variance": "degrees_of_freedom",
+    "block_columns": 256,
+    "broad": "broad_clusters_122023",
+    "specific": "RNA:pat_clust_putative_annotations"
+  }
+}

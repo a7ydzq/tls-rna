@@ -1,0 +1,28 @@
+Rights and sources
+
+This distribution contains independently written analysis code. No third-party
+source files, original figures, pretrained weights or raw study records are bundled.
+The supplied manuscript remains subject to its existing rights. No additional
+license for the manuscript, original software or data is granted by this notice.
+
+The displayed numerical references are transcribed from the supplied manuscript,
+Tables 2 through 5, Figures 1 through 3, and sections 3.3 and 3.4. The title and
+source digest are in study.json. Figures in observations were drawn from the
+calculations here. The separate pan-cancer atlas named on page 16 supplies no code.
+
+Data provenance by public accession and publication identifier
+
+GSE273952   10.1016/j.ccell.2026.06.006
+GSE175540   10.1016/j.immuni.2022.02.001
+GSE271675   10.1038/s41467-025-67856-5
+GSE278936   10.1038/s41467-024-54364-1
+GSE159673   10.1128/mbio.02444-23
+GSE181062   10.1038/s43018-022-00391-0
+
+Context records 10.5281/zenodo.8373756 and 10.5281/zenodo.14620362 are CC BY 4.0.
+Their original titles, source records and versions are indexed in source_review.json
+and dataset_urls.txt. No observations from these records entered the comparisons.
+
+All copyrights and notices of external libraries remain with their respective
+rights holders. NumPy, SciPy, h5py, Matplotlib, OmegaConf and PyTorch are installed
+separately under the terms distributed with each package.

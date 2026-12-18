@@ -1,0 +1,177 @@
+{
+  "maturity": {
+    "all": {
+      "sections": 19,
+      "annotations": 18,
+      "tissue": 75358,
+      "rows": 74274,
+      "no_row": 1084,
+      "blank": 99,
+      "nonempty": 74175,
+      "sfl": 246,
+      "immature": 1417,
+      "tls": 0,
+      "non_tls": 71618,
+      "pfl": 14,
+      "aggregate": 0,
+      "off_tissue_rows": 0
+    },
+    "paired": {
+      "sections": 5,
+      "annotations": 5,
+      "tissue": 16662,
+      "rows": 16662,
+      "no_row": 0,
+      "blank": 79,
+      "nonempty": 16583,
+      "sfl": 246,
+      "immature": 377,
+      "tls": 0,
+      "non_tls": 15865,
+      "pfl": 14,
+      "aggregate": 0,
+      "off_tissue_rows": 0
+    },
+    "immature_only": {
+      "sections": 9,
+      "annotations": 9,
+      "tissue": 43723,
+      "rows": 43723,
+      "no_row": 0,
+      "blank": 20,
+      "nonempty": 43703,
+      "sfl": 0,
+      "immature": 1040,
+      "tls": 0,
+      "non_tls": 42559,
+      "pfl": 0,
+      "aggregate": 0,
+      "off_tissue_rows": 0
+    },
+    "sfl_fraction": 1.0,
+    "immature_fraction": 0.26605504587155965,
+    "selected": [
+      1,
+      3,
+      8,
+      14,
+      16
+    ]
+  },
+  "binary": {
+    "all": {
+      "sections": 24,
+      "annotations": 23,
+      "tissue": 74220,
+      "rows": 68512,
+      "no_row": 5708,
+      "blank": 6493,
+      "nonempty": 62019,
+      "sfl": 0,
+      "immature": 0,
+      "tls": 2324,
+      "non_tls": 59535,
+      "pfl": 0,
+      "aggregate": 160,
+      "off_tissue_rows": 9
+    },
+    "removed": 11,
+    "removed_with_identical_matrix": 11,
+    "digest_only_matches": 0,
+    "retained": {
+      "sections": 13,
+      "annotations": 12,
+      "tissue": 37543,
+      "rows": 31835,
+      "no_row": 5708,
+      "blank": 6470,
+      "nonempty": 25365,
+      "sfl": 0,
+      "immature": 0,
+      "tls": 467,
+      "non_tls": 24738,
+      "pfl": 0,
+      "aggregate": 160,
+      "off_tissue_rows": 9
+    },
+    "both": {
+      "sections": 6,
+      "annotations": 6,
+      "tissue": 19383,
+      "rows": 18535,
+      "no_row": 848,
+      "blank": 1,
+      "nonempty": 18534,
+      "sfl": 0,
+      "immature": 0,
+      "tls": 389,
+      "non_tls": 18145,
+      "pfl": 0,
+      "aggregate": 0,
+      "off_tissue_rows": 9
+    },
+    "annotation_files": {
+      "tls": 390,
+      "non_tls": 18153,
+      "denominator": 18543,
+      "prevalence": 0.021032195437631452,
+      "blank": 1,
+      "tissue_minus_rows": 839,
+      "spot_interval": [
+        0.019015298161452657,
+        0.023201172864060336
+      ]
+    },
+    "excluded_annotation_rows": {
+      "tls": 1,
+      "non_tls": 8,
+      "blank": 0,
+      "all": 9
+    },
+    "aligned": {
+      "tls": 389,
+      "non_tls": 18145,
+      "no_row": 848,
+      "blank": 1,
+      "denominator": 18534,
+      "prevalence": 0.020988453652746306,
+      "excluded": 849,
+      "spot_interval": [
+        0.018973188985168515,
+        0.023155889430559285
+      ]
+    },
+    "interval_level": 0.95,
+    "paired_counterparts": [
+      1,
+      3,
+      8,
+      14
+    ]
+  },
+  "nuclei": {
+    "primary_samples": 27,
+    "excluded_samples": 11,
+    "excluded_nuclei": 88132,
+    "annotation_rows": 282956,
+    "registered_specimens": 38,
+    "donors": 5,
+    "nuclei": 194824,
+    "broad": 7400,
+    "both": 3053,
+    "concordance": 0.4125675675675676,
+    "largest_two": 7366,
+    "largest_two_fraction": 0.9954054054054055,
+    "effective_donors": 1.813563067218675
+  },
+  "spatial": {
+    "listed": 41985,
+    "tissue": 41985,
+    "shared": 41985,
+    "extra": 0,
+    "missing": 0,
+    "repeated": 0,
+    "sections": 17,
+    "concordant_sections": 17
+  }
+}

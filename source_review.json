@@ -1,0 +1,81 @@
+{
+  "metadata_files": 14,
+  "metadata_with_changed_bytes": [],
+  "series": [
+    {
+      "accession": "GSE159673",
+      "title": "Genome-wide analysis of chromatin accessibility in human tonsillar B cell subsets",
+      "updated": "Jan 29 2024",
+      "samples": 15,
+      "selected": 0,
+      "verified_sample_files": 0,
+      "filtered_matrices": 0
+    },
+    {
+      "accession": "GSE175540",
+      "title": "Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer",
+      "updated": "Apr 19 2022",
+      "samples": 24,
+      "selected": 24,
+      "verified_sample_files": 71,
+      "filtered_matrices": 24
+    },
+    {
+      "accession": "GSE181062",
+      "title": "A single-cell map of dynamic chromatin landscapes of immune cells in renal cell carcinoma (scATAC-Seq)",
+      "updated": "Aug 02 2022",
+      "samples": 20,
+      "selected": 0,
+      "verified_sample_files": 0,
+      "filtered_matrices": 0
+    },
+    {
+      "accession": "GSE271675",
+      "title": "Dynamics of Tumor Heterogeneity from Primary to Metastatic Dissemination in Prostate Cancer",
+      "updated": "Jan 13 2026",
+      "samples": 44,
+      "selected": 1,
+      "verified_sample_files": 1,
+      "filtered_matrices": 0
+    },
+    {
+      "accession": "GSE273952",
+      "title": "GABA promotes resistance to immunotherapy of patients with TLS-positive tumors [Spatial Transcriptomics]",
+      "updated": "Oct 07 2026",
+      "samples": 19,
+      "selected": 19,
+      "verified_sample_files": 56,
+      "filtered_matrices": 19
+    },
+    {
+      "accession": "GSE278936",
+      "title": "Single cell and spatial transcriptomics highlight the interaction of club-like cells with immunosuppressive myeloid cells in prostate cancer",
+      "updated": "Jan 28 2025",
+      "samples": 52,
+      "selected": 17,
+      "verified_sample_files": 34,
+      "filtered_matrices": 0
+    }
+  ],
+  "records": [
+    {
+      "accession": "14620362",
+      "title": "10x Visium Spatial Transcriptomics Dataset: Kidney (3) and Lung (5) Cancer with Tertiary Lymphoid Structures",
+      "version": "v1",
+      "license": "CC BY 4.0"
+    },
+    {
+      "accession": "8373756",
+      "title": "Seurat objects associated with the tonsil cell atlas",
+      "version": "2.0",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "registered_roles": {
+    "annotation": 41,
+    "matrix": 43,
+    "positions": 60,
+    "nuclei": 1,
+    "barcodes": 17
+  }
+}

@@ -1,0 +1,6 @@
+section	sfl_share	sfl_share_lineage	sfl_share_trio	shared_inspection	shared_target_spots	shared_hits	lineage_only_hits	trio_only_hits	spot_difference	region_difference
+1	0.6	0.5	0.5	87	24	2	0	0	0	0
+3	0.1111111111111111	0.2	0.125	299	94	5	0	3	6	3
+8	0.42857142857142855	0.75	0.75	274	105	4	0	0	-11	0
+14	0.17647058823529413	0.5	0.5	295	78	6	0	0	3	0
+16	0.6666666666666666	1.0	1.0	395	51	2	0	0	0	0

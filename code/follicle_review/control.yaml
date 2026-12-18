@@ -1,0 +1,6 @@
+engineering_defaults:
+  seed: 37
+  steps: 2
+  learning_rate: 0.125
+  momentum: 0.5
+  section: 1

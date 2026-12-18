@@ -1,0 +1,435 @@
+{
+  "title": "Projecting B-Cell Chromatin States onto Spatial Transcriptomes Requires an RNA Baseline",
+  "algorithm": "SHA-256",
+  "coverage": "All distributed files except this self-referential index. Local downloads, installed packages and optimizer state are excluded.",
+  "code_counts": {
+    "python_files": 32,
+    "functions": 269,
+    "nonblank_lines": 4717,
+    "lines_with_letters_or_digits": 4555,
+    "syntax_statements": 3791
+  },
+  "counts_note": "Counts include scientific algorithms, data checks, release verification and independent tests. Nonblank lines count Python only. The stricter line count excludes punctuation-only lines.",
+  "package_modules_reached": 23,
+  "checks": {
+    "symbol_and_test_resolution": "PASS",
+    "duplicate_functions_and_five_statement_windows": "PASS",
+    "module_reachability": "PASS",
+    "tokenized_comments_empty_bodies_constant_branches": "PASS",
+    "path_contact_credential_and_metadata_scan": "PASS",
+    "source_link_inventory": "PASS",
+    "scope": "Static checks apply to this file set. Exact syntax matches are checked for functions of at least three statements and runs of five statements."
+  },
+  "files": [
+    {
+      "file": ".gitignore",
+      "bytes": 115,
+      "sha256": "a31b47a976664749b2b0ba6944dbea465032fbbda5b4dd8a40fa9627a5c70a4d"
+    },
+    {
+      "file": "NOTICE",
+      "bytes": 1435,
+      "sha256": "6410e527f1af5796eb27996aafbd79a599f8ae79d34838b01d2cc5e7bee563eb"
+    },
+    {
+      "file": "README.md",
+      "bytes": 3803,
+      "sha256": "aeccc9317e0342fcb07975839d2835892fe31328cbff21882538b7615fd022e5"
+    },
+    {
+      "file": "claim_to_code.json",
+      "bytes": 26980,
+      "sha256": "ed2a3a125f2deef84dbb77552a9938ad690418bfae5cb621489ffb02564632f9"
+    },
+    {
+      "file": "code/.pre-commit-config.yaml",
+      "bytes": 529,
+      "sha256": "d51ca48a837f0ac8b9bd3bcad0eb2bccc1d9bfcfbaa7ed88a755d5c95ae09f8d"
+    },
+    {
+      "file": "code/Dockerfile",
+      "bytes": 192,
+      "sha256": "f37bb053f93ce80bfba3c3f40bf036cd1180f02f827a99ddc556fbaa23296e12"
+    },
+    {
+      "file": "code/checks/conftest.py",
+      "bytes": 883,
+      "sha256": "0b22a5cfa24ffdcfa7df9422ea72371573700988c65063c6f90912865bd3ed58"
+    },
+    {
+      "file": "code/checks/test_field_validation.py",
+      "bytes": 17698,
+      "sha256": "82d568b86a58407c1197f3aa763fd0f8fb29cc178dcb5a2328f1afeafad04b35"
+    },
+    {
+      "file": "code/checks/test_geo_intake.py",
+      "bytes": 8440,
+      "sha256": "563c04d7d8801311922684ecae8c10a0c597436f87e968ad37307f9d83496a48"
+    },
+    {
+      "file": "code/checks/test_observed_contrasts.py",
+      "bytes": 10217,
+      "sha256": "a55e7a2f0bf8169ef3a1a72b636efbaa4ba3cc12033500e4191df94fd0b41dc7"
+    },
+    {
+      "file": "code/checks/test_registry.py",
+      "bytes": 2608,
+      "sha256": "c386a22f8d1b8e6e32955f457eda976973622a00fe3f157a6b865845c8db0f71"
+    },
+    {
+      "file": "code/checks/test_renal_gradients.py",
+      "bytes": 4767,
+      "sha256": "1cf4fad90e0470c5b3b59ff0a24a3ab77aff1b8681f412319ee288f750fbde7b"
+    },
+    {
+      "file": "code/checks/test_series.py",
+      "bytes": 5875,
+      "sha256": "05cef8097c24413e02068ab313949bbbf1ce1d112ededd08afa39247a8d5ba5c"
+    },
+    {
+      "file": "code/checks/test_study.py",
+      "bytes": 5617,
+      "sha256": "be53d40c632c348b414be592242014b530c4d88ef020ae6ffab5e5e80d2e231a"
+    },
+    {
+      "file": "code/environment.yml",
+      "bytes": 121,
+      "sha256": "aaa2bacee9f00bd8578014639bcca496a9f329031c2c38a51f71082af33c18f7"
+    },
+    {
+      "file": "code/follicle_review/__init__.py",
+      "bytes": 87,
+      "sha256": "fcf9de606f3be2710cef803d5f678d16384f32e60e2bdbe8f48745b5c4c0dcdb"
+    },
+    {
+      "file": "code/follicle_review/catalogue_audit.py",
+      "bytes": 8685,
+      "sha256": "04fae3dcba6f30924a18fa91435eb0f17730b0d3f1cc33193ffb8fb059191a37"
+    },
+    {
+      "file": "code/follicle_review/command.py",
+      "bytes": 5302,
+      "sha256": "736034f3c3c7b7cef9bd1d7fabc4f2ad1dce3ae19586db62da0fcdee94d745b6"
+    },
+    {
+      "file": "code/follicle_review/comparison.py",
+      "bytes": 4753,
+      "sha256": "2e3a76a4fcca79af7e014cad1903b902e9c6ba2410aaf1475a5e78ab9a480605"
+    },
+    {
+      "file": "code/follicle_review/contrasts.py",
+      "bytes": 4577,
+      "sha256": "52a324c22a91553da7f63665607377242dc2963798ce6306e31a4d635c966f21"
+    },
+    {
+      "file": "code/follicle_review/control.py",
+      "bytes": 6715,
+      "sha256": "30e6ff5a5355c0c3beacafcff8e1355713ee142d70523d2defbd34565dedf8b8"
+    },
+    {
+      "file": "code/follicle_review/control.yaml",
+      "bytes": 96,
+      "sha256": "d2ae2c62d790e9b7ffbc535de60a827665571f229fc51eca98aedbf3afa1be24"
+    },
+    {
+      "file": "code/follicle_review/counts.py",
+      "bytes": 6801,
+      "sha256": "3f7a190a95f14c2e2f912be9f9592966b1f808dca67c6bb21a793c48bce88e59"
+    },
+    {
+      "file": "code/follicle_review/figures.py",
+      "bytes": 11542,
+      "sha256": "54d8dfe20930cd27b66e360cb7aad5b3366a805b66dd545f03358f4f77c768fc"
+    },
+    {
+      "file": "code/follicle_review/inspection.py",
+      "bytes": 9694,
+      "sha256": "6807ce7664f9f081ba6a5f180486f574dc721317a5996ae07d1850847cdf257f"
+    },
+    {
+      "file": "code/follicle_review/intake.py",
+      "bytes": 3109,
+      "sha256": "a858e5f79fc10b971d499de4729a5a91f96761c251580815fc6a52600fa05983"
+    },
+    {
+      "file": "code/follicle_review/lattice.py",
+      "bytes": 4524,
+      "sha256": "c1ffaae64514a5433105b2a956f7744fa01d5373f59ea9e29bdc1a6eaf7d63fc"
+    },
+    {
+      "file": "code/follicle_review/local_geo.py",
+      "bytes": 3017,
+      "sha256": "c08757c21f3324568a3f4f2f5884b7f36f765bf4ceebafe31525fdcbdd28212e"
+    },
+    {
+      "file": "code/follicle_review/matching.py",
+      "bytes": 6089,
+      "sha256": "017889fc9fa0d0282974369be6b3f4a02401a306edd74053840ac3fc9e5f47b4"
+    },
+    {
+      "file": "code/follicle_review/protocol.py",
+      "bytes": 3703,
+      "sha256": "7a0297decacbc3b1056da3d2ecb691b98fb9f8d915391e285a349051ed35ed2f"
+    },
+    {
+      "file": "code/follicle_review/reconciliation.py",
+      "bytes": 13014,
+      "sha256": "93ffb96e2cd01cec9683a59fd6383683757cc48ab8b7a55c26fa16bc8ffa15e0"
+    },
+    {
+      "file": "code/follicle_review/reference.py",
+      "bytes": 4904,
+      "sha256": "ce18f1fd2fe88be1f6c954015458a1d0d0fa7a0e27bf5122a3b4c4134209581a"
+    },
+    {
+      "file": "code/follicle_review/renal.py",
+      "bytes": 7105,
+      "sha256": "775f6387e68d320bf999ee88ee2b7e29f63cfbf639d474e7cb250bcab4530d51"
+    },
+    {
+      "file": "code/follicle_review/section_totals.py",
+      "bytes": 7603,
+      "sha256": "8c4e00d2012b119e8076191e56df77a40c46d9e1804b244658693cc8286b1f96"
+    },
+    {
+      "file": "code/follicle_review/sections.yaml",
+      "bytes": 750,
+      "sha256": "23cd7bae4cdc81e55c9a86f6458d9a0874f1ab89c75d6ea28debcdb8872d9e8a"
+    },
+    {
+      "file": "code/follicle_review/sources.py",
+      "bytes": 10351,
+      "sha256": "19c6c2f1af110bcf342f131ce0cd200dc96452c6fe90e3ce60dc8a961c8c13bc"
+    },
+    {
+      "file": "code/follicle_review/statistics.py",
+      "bytes": 3934,
+      "sha256": "6c309b9b9ee6999e20de66c21f8b28d80c0deab46f040fd9efc5873604088219"
+    },
+    {
+      "file": "code/follicle_review/storage.py",
+      "bytes": 2912,
+      "sha256": "4fe2aee429550f304a5c85195aad8b3e410cfb2e79801ee434b555fbef8d7698"
+    },
+    {
+      "file": "code/follicle_review/study.py",
+      "bytes": 6076,
+      "sha256": "20fa91f855fdcd267fa1de467bc663228f6d48971a1d76374bcb8a8acc4b9e9c"
+    },
+    {
+      "file": "code/follicle_review/visium.py",
+      "bytes": 7046,
+      "sha256": "3144b297da5a97b9cb7259161b4cb05950f7082e3208129687c5aef01e1f6ee7"
+    },
+    {
+      "file": "code/pyproject.toml",
+      "bytes": 1118,
+      "sha256": "a49575b3d0e6a8b0d5be275c38c75fb208fccfea431759744528c128a6b8fd0f"
+    },
+    {
+      "file": "code/verify_release.py",
+      "bytes": 11602,
+      "sha256": "5059609dec5229158d2fd55814905ca0b2f65cac57e5a28551dcad0956bd29a7"
+    },
+    {
+      "file": "dataset_urls.txt",
+      "bytes": 19648,
+      "sha256": "2e184a94b210dd751f15c1918b2d1988c50f34f1dd5f5cf083a53f98fc6ac96a"
+    },
+    {
+      "file": "inputs.json",
+      "bytes": 45573,
+      "sha256": "4321f97cbd5efdcbf5a4432ebcbfac4ed759539b5e755dc46487c3fa03722f57"
+    },
+    {
+      "file": "numerical_comparison.tsv",
+      "bytes": 11537,
+      "sha256": "fc6a3c8eadc429944e30f616db4c2109928431b3acddf774298540d447015a33"
+    },
+    {
+      "file": "observations/by_section.tsv",
+      "bytes": 17958,
+      "sha256": "18d32d296e00f2c645d29fd6f361a5235fbaf16373e5ca2adf0f86e569c924dc"
+    },
+    {
+      "file": "observations/cohorts.json",
+      "bytes": 3591,
+      "sha256": "ae8681035b2d476c9e0b5f1e22730a266eb2ae1564a9c85a03fe24e900b2251c"
+    },
+    {
+      "file": "observations/cohorts.png",
+      "bytes": 93301,
+      "sha256": "101bbbd8289b6b7edd611563ed29e74267c52733c7fa6a4a47a4e5c13650ca59"
+    },
+    {
+      "file": "observations/composition.tsv",
+      "bytes": 393,
+      "sha256": "1ef8a62227d404d866d958c9683173f1ca3524f31f6f7ad6c0824cb67ddd2b35"
+    },
+    {
+      "file": "observations/contrasts.png",
+      "bytes": 132783,
+      "sha256": "a9b62c1efb057fcb4f94abc1d5208bfbe2c5aa82ec7aacfabe9c97e2031f30fd"
+    },
+    {
+      "file": "observations/contrasts.tsv",
+      "bytes": 7677,
+      "sha256": "02cfaa974040c8eafa92fe4b7754751098023360ad53fafe1545ff63205fd317"
+    },
+    {
+      "file": "observations/coordinate_pairs.tsv",
+      "bytes": 735,
+      "sha256": "732ef483776b176bc8e732cf83fc938e3bec4f2dffbfed6c63c97654156fd2ce"
+    },
+    {
+      "file": "observations/decisions.tsv",
+      "bytes": 105637,
+      "sha256": "b05cd11f9b0891e432b004f0c63740a6baa5981709a9b78f8eedb35aae9c70e4"
+    },
+    {
+      "file": "observations/depth.tsv",
+      "bytes": 630,
+      "sha256": "3b8ee024822a0fae6769c847a8277d4871598aa65f9da526106defe96da28586"
+    },
+    {
+      "file": "observations/design.png",
+      "bytes": 158370,
+      "sha256": "3296164735434c991d05a297eecf7b660bbf89c319132c62ebf2a7d9bf90c710"
+    },
+    {
+      "file": "observations/donor_counts.tsv",
+      "bytes": 461,
+      "sha256": "3366564ecdc2203968597a71304eca4a1e7c2c6236e7a9b71bcb00d9e7a3b453"
+    },
+    {
+      "file": "observations/file_audit.json",
+      "bytes": 44204,
+      "sha256": "c32d1e9d8f24a9b3a43844696401a6a1221651c71c49d101d9e77a04dded0cab"
+    },
+    {
+      "file": "observations/independent_units.tsv",
+      "bytes": 429,
+      "sha256": "7d11867613bce3c1f51db532fb0e81a9723300394d8ad60ea0f78c205a372eeb"
+    },
+    {
+      "file": "observations/matching.tsv",
+      "bytes": 4759,
+      "sha256": "c4b4e27f036e4e3072f90c78c26642fe3230cd7a9c396a2c39e46ca026f2c676"
+    },
+    {
+      "file": "observations/maturity_census.tsv",
+      "bytes": 1317,
+      "sha256": "d430fe43b4d47a11510fb26ac3b452099b76e3802c7b4cde3d9690aa3dec9095"
+    },
+    {
+      "file": "observations/omissions.tsv",
+      "bytes": 412,
+      "sha256": "e8e6ca7b3ef5661e430d40a6bce85854ff2452aed4d2578d0ed72af61a2c3a86"
+    },
+    {
+      "file": "observations/overlap.tsv",
+      "bytes": 4238,
+      "sha256": "755ed028814e87d24e7aab2e2aaba93c4b6ca031a4a3e18e51436f17ae1516ad"
+    },
+    {
+      "file": "observations/panels.tsv",
+      "bytes": 3192,
+      "sha256": "e28300803812522ff46bfb947d7ace17b1b2de74814d72f7afe94052928bc254"
+    },
+    {
+      "file": "observations/permutations.tsv",
+      "bytes": 203550,
+      "sha256": "ca586edecaeafad2d1dc0d1f7189319d4077f4bebf81553a32c223784ef99b42"
+    },
+    {
+      "file": "observations/random_diagnostics.tsv",
+      "bytes": 3958,
+      "sha256": "1e63afa4718963d1d4a1307f4c1a78df07d750ddb7eea0a044ca3e77bcd78d1b"
+    },
+    {
+      "file": "observations/reached.tsv",
+      "bytes": 4259,
+      "sha256": "f7ca7ef0fd343099e0e99a4e47bf4d78744579f79a59514452c35c37ed89e8bd"
+    },
+    {
+      "file": "observations/regions.tsv",
+      "bytes": 2219,
+      "sha256": "d13a141316a0a5645418d70378e7c1f83f16676a045ed850b1869dc02f5b75a7"
+    },
+    {
+      "file": "observations/renal_matrices.tsv",
+      "bytes": 7412,
+      "sha256": "9e4e67460d7ead8020a8cc158d8c8ecf5806affa9846fedbebaa1187bb70c148"
+    },
+    {
+      "file": "observations/results.json",
+      "bytes": 4047,
+      "sha256": "a2bb1c3728712e5f44bcdec96251ebde57437f3ec4905276c5322e13e4776aae"
+    },
+    {
+      "file": "observations/review.png",
+      "bytes": 192805,
+      "sha256": "2a852a0ad41419cada985208ac1db37c376d575b9c78c95b95d9f5a7f35c91da"
+    },
+    {
+      "file": "observations/settings.json",
+      "bytes": 1231,
+      "sha256": "42b814828c744fdf3bf56d6965d672a36962a5c3c75793d29242c12b3259a7dc"
+    },
+    {
+      "file": "observations/support.tsv",
+      "bytes": 561,
+      "sha256": "afcaea09e358fe2d684db4bfe471810dcb378dc3af671f3373ff3550c4ea7fbf"
+    },
+    {
+      "file": "observations/table2.tsv",
+      "bytes": 485,
+      "sha256": "ddec5ebeff51cdd606f2c05c1c804b91b9601afd35b7872751cf654255159bfa"
+    },
+    {
+      "file": "observations/table3.tsv",
+      "bytes": 628,
+      "sha256": "d86df02d6fe1c10aa9b85eefbdaea6c3450e44e3c5d5a21e788fe4147490cf0c"
+    },
+    {
+      "file": "observations/table4.tsv",
+      "bytes": 1196,
+      "sha256": "890fdab6e7b472f7f129220669e95e1a7703a6abe2c2ed402202e5fad354e967"
+    },
+    {
+      "file": "observations/table5.tsv",
+      "bytes": 403,
+      "sha256": "f88d9ba7ecdac2f06060e3fffaaefc5024ea02680c9348c35bc077011df55097"
+    },
+    {
+      "file": "observations/visits.tsv",
+      "bytes": 2647640,
+      "sha256": "808342cfb70f42e34dfbeb0bfcfdc7fb577ad31ca971ee8cc163049be5656d87"
+    },
+    {
+      "file": "observations/weighting.tsv",
+      "bytes": 6575,
+      "sha256": "e4c4de544e4316b11477a1eb474cb97ada869acbcfe69edc71590acf0670d3cd"
+    },
+    {
+      "file": "printed_values.json",
+      "bytes": 3590,
+      "sha256": "8ce88beb36143037e5aafea2f2b68770cd0980290388ec6c3408a68bc81ff8eb"
+    },
+    {
+      "file": "source_review.json",
+      "bytes": 2466,
+      "sha256": "319b7f3f39a4b05673c5f04f9b710e83e4dc6992a56795e046970e658f3aa4e3"
+    },
+    {
+      "file": "study.json",
+      "bytes": 4515,
+      "sha256": "8566bc0171bff250ad8204d015867a4cfbbdc227be16a2cf1cc2093599aa8452"
+    },
+    {
+      "file": "verification_report.json",
+      "bytes": 10103,
+      "sha256": "2739578771d77ac46cbd84d75df33490c482f1dc9a3de50dbd29b56baeb3d285"
+    }
+  ]
+}

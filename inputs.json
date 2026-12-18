@@ -1,0 +1,1390 @@
+{
+  "assets": [
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924030",
+      "role": "annotation",
+      "name": "GSM5924030_ffpe_c_2_TLS_annotation.csv.gz",
+      "size": 24857,
+      "sha256": "7672457f6fcc4ec79f90678ff745016000394bef6e3b129ba1365a54aa31d29d"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924030",
+      "role": "matrix",
+      "name": "GSM5924030_ffpe_c_2_filtered_feature_bc_matrix.h5",
+      "size": 17442356,
+      "sha256": "8a1acb88e9f85836a80b4389a9ab4a17692d6261139cb71c3e4b5ca4ac0aa6d6"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924030",
+      "role": "positions",
+      "name": "GSM5924030_ffpe_c_2_tissue_positions_list.csv.gz",
+      "size": 53309,
+      "sha256": "fec025dccbdccaaa96133007d8832d0edf860aa7274030067ae7c7fcdaf9db0f"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924031",
+      "role": "annotation",
+      "name": "GSM5924031_ffpe_c_3_TLS_annotation.csv.gz",
+      "size": 26343,
+      "sha256": "9a69cd935ab0352223b8dd70df14d8661a28d5d7f4ad956779e29b53e7500886"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924031",
+      "role": "matrix",
+      "name": "GSM5924031_ffpe_c_3_filtered_feature_bc_matrix.h5",
+      "size": 29467852,
+      "sha256": "151cee3d820e389a3312ac740b04c4f351adf4a6a04a4ee50e99d6de5e61b683"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924031",
+      "role": "positions",
+      "name": "GSM5924031_ffpe_c_3_tissue_positions_list.csv.gz",
+      "size": 56390,
+      "sha256": "2596a94cecf6d90e1bde65b78cca2d70671793c562ddb97fd4a4afa2d762fa7c"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924032",
+      "role": "annotation",
+      "name": "GSM5924032_ffpe_c_4_TLS_annotation.csv.gz",
+      "size": 21452,
+      "sha256": "c939f30aa3c2b839db26c02fee90e1a1a7299d943a714d64bc4954355be21821"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924032",
+      "role": "matrix",
+      "name": "GSM5924032_ffpe_c_4_filtered_feature_bc_matrix.h5",
+      "size": 20470653,
+      "sha256": "8b8b43ddb622d0d3d1df971198c0830045b91d37955afdac8d90372cb9f00d7a"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924032",
+      "role": "positions",
+      "name": "GSM5924032_ffpe_c_4_tissue_positions_list.csv.gz",
+      "size": 58414,
+      "sha256": "82ca8ba4ce41a37f7c35af937e97a9bb5760652365991b5bf3d10fcda3a9bc6a"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924033",
+      "role": "annotation",
+      "name": "GSM5924033_ffpe_c_7_TLS_annotation.csv.gz",
+      "size": 27270,
+      "sha256": "78015d0ec28b05410fa1f32f57669e5d6497cb0978d44cbbe5842e7873b62e63"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924033",
+      "role": "matrix",
+      "name": "GSM5924033_ffpe_c_7_filtered_feature_bc_matrix.h5",
+      "size": 26670191,
+      "sha256": "4971e6b50312b8c71571670d63a21c7c59b4f3f23a5d6d2f27f39c665db6e9d2"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924033",
+      "role": "positions",
+      "name": "GSM5924033_ffpe_c_7_tissue_positions_list.csv.gz",
+      "size": 53177,
+      "sha256": "9d5d0ea202cfd4d2bcc764424ba57fb6e69765e51d890d24b3805b00764e6686"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924034",
+      "role": "matrix",
+      "name": "GSM5924034_ffpe_c_10_filtered_feature_bc_matrix.h5",
+      "size": 15955573,
+      "sha256": "bdb0cf97fae459eca0516afe7fdc79385f4363b090cc94337653e777c788f050"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924034",
+      "role": "positions",
+      "name": "GSM5924034_ffpe_c_10_tissue_positions_list.csv.gz",
+      "size": 55376,
+      "sha256": "2628902c42c3e99efa3e44884d562796317a6150618dc1db862d8704d28c8c4c"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924035",
+      "role": "annotation",
+      "name": "GSM5924035_ffpe_c_20_TLS_annotation.csv.gz",
+      "size": 27058,
+      "sha256": "b42c8a7ac25891fc4328ab70e03bda96d5d474c8f4a7fe8ffe607049236aa7fa"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924035",
+      "role": "matrix",
+      "name": "GSM5924035_ffpe_c_20_filtered_feature_bc_matrix.h5",
+      "size": 15078038,
+      "sha256": "2d08971a5778475cfe0887303729da8e69e86cde1f1c40a796ce569bd0fbf7ed"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924035",
+      "role": "positions",
+      "name": "GSM5924035_ffpe_c_20_tissue_positions_list.csv.gz",
+      "size": 55691,
+      "sha256": "b912741c821d91107d56376d59aca440922fc4323aaf1ec9ac0c2b37ef870215"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924036",
+      "role": "annotation",
+      "name": "GSM5924036_ffpe_c_21_TLS_annotation.csv.gz",
+      "size": 26674,
+      "sha256": "4e8a93588df3e6e826e005082c52c12227e584b6a40559f213c423a335744c74"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924036",
+      "role": "matrix",
+      "name": "GSM5924036_ffpe_c_21_filtered_feature_bc_matrix.h5",
+      "size": 26024253,
+      "sha256": "bc7b2eb16b656e5a171a55d90211ff727110594e397548c29718bae64b25391e"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924036",
+      "role": "positions",
+      "name": "GSM5924036_ffpe_c_21_tissue_positions_list.csv.gz",
+      "size": 55263,
+      "sha256": "a5ffb1ab48e786cb4ce5a1296aad3f3f861f9e41361ed2a0da22357dea347ae8"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924037",
+      "role": "annotation",
+      "name": "GSM5924037_ffpe_c_34_TLS_annotation.csv.gz",
+      "size": 19874,
+      "sha256": "dde0a3949d8b53f1c47f17a6dc6a648eed5214c8d23bbbb57c04e2d379b5cb49"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924037",
+      "role": "matrix",
+      "name": "GSM5924037_ffpe_c_34_filtered_feature_bc_matrix.h5",
+      "size": 11548829,
+      "sha256": "0ebf8b76342b860e1f45958136b41eb0b756375541a7f09a77d8eb819a1dc4f9"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924037",
+      "role": "positions",
+      "name": "GSM5924037_ffpe_c_34_tissue_positions_list.csv.gz",
+      "size": 54000,
+      "sha256": "cb984ac541e6e5a49610f47a564f0ca6a3d65bd52ae138f2a6c61e73379925b7"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924038",
+      "role": "annotation",
+      "name": "GSM5924038_ffpe_c_36_TLS_annotation.csv.gz",
+      "size": 18218,
+      "sha256": "794a4795c1c73a189963e8bb9aff3b3e010881f7321b527d012b8760f337cf5a"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924038",
+      "role": "matrix",
+      "name": "GSM5924038_ffpe_c_36_filtered_feature_bc_matrix.h5",
+      "size": 15254378,
+      "sha256": "920c351e46eacc8c8442c3957342d610ef73295501179d9dc6f3f59bbba5785e"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924038",
+      "role": "positions",
+      "name": "GSM5924038_ffpe_c_36_tissue_positions_list.csv.gz",
+      "size": 55471,
+      "sha256": "19c5b8c6553be4ba22a1dd2e1e7bddd09a3c87ffcad7e559277177bb13cc1250"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924039",
+      "role": "annotation",
+      "name": "GSM5924039_ffpe_c_39_TLS_annotation.csv.gz",
+      "size": 26830,
+      "sha256": "a14425ebfbd996f76a52ee16df8bec10e37968c8b1e5aab8b2561c61ab013753"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924039",
+      "role": "matrix",
+      "name": "GSM5924039_ffpe_c_39_filtered_feature_bc_matrix.h5",
+      "size": 21409590,
+      "sha256": "c798d5af9a711660da7c4edaef070b5ac88674089ce9e9bfee8832ce4a738956"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924039",
+      "role": "positions",
+      "name": "GSM5924039_ffpe_c_39_tissue_positions_list.csv.gz",
+      "size": 54108,
+      "sha256": "0835be51e95fc3fd1b4feda2f3176c39516a61ad3ec00436d7f1ad73a8b97f12"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924040",
+      "role": "annotation",
+      "name": "GSM5924040_ffpe_c_45_TLS_annotation.csv.gz",
+      "size": 24821,
+      "sha256": "c0ccc6cefafd309164ac75e7cf7f660178d722953e21ecdb198dea772bea2e43"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924040",
+      "role": "matrix",
+      "name": "GSM5924040_ffpe_c_45_filtered_feature_bc_matrix.h5",
+      "size": 19474587,
+      "sha256": "cacd3fa9419fbfc8f745066da385d6b5b2e1b296d9059a5b94c5f6d5b66568de"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924040",
+      "role": "positions",
+      "name": "GSM5924040_ffpe_c_45_tissue_positions_list.csv.gz",
+      "size": 53276,
+      "sha256": "083f8830c36ae5b9174b53b01681e869fc0eff3fa9140b6d85a35d065df4f528"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924041",
+      "role": "annotation",
+      "name": "GSM5924041_ffpe_c_51_TLS_annotation.csv.gz",
+      "size": 24177,
+      "sha256": "ddb08e9b08342150d35b78dfd4656034d16fc67268cb5703af9e35e463ebd0c3"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924041",
+      "role": "matrix",
+      "name": "GSM5924041_ffpe_c_51_filtered_feature_bc_matrix.h5",
+      "size": 19998564,
+      "sha256": "4cc93ebc752be67381b1374b12c2abc9c12317e9ceb02cdb2613e487e72d9bf4"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924041",
+      "role": "positions",
+      "name": "GSM5924041_ffpe_c_51_tissue_positions_list.csv.gz",
+      "size": 54297,
+      "sha256": "354d4a7bd6c2f363ddca0d2d9bce64fb7e9e570ec619a7481534fd0b906869bc"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924042",
+      "role": "annotation",
+      "name": "GSM5924042_frozen_a_1_TLS_annotation.csv.gz",
+      "size": 8179,
+      "sha256": "29264231e52f7a9b28fdb2661ddd69a4739a83f1120ccf6eff134f1b59e49bd8"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924042",
+      "role": "matrix",
+      "name": "GSM5924042_frozen_a_1_filtered_feature_bc_matrix.h5",
+      "size": 9175796,
+      "sha256": "7a01de0e53762a944a84c1d58cceb8a38f3ab3b448588b52ac6b781f010db7a9"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924042",
+      "role": "positions",
+      "name": "GSM5924042_frozen_a_1_tissue_positions_list.csv.gz",
+      "size": 62764,
+      "sha256": "bdb3e11496d08ac710f11b6a092ef044346fc2f4e17b1f5a4014b41c24d2b5ed"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924043",
+      "role": "annotation",
+      "name": "GSM5924043_frozen_a_3_TLS_annotation.csv.gz",
+      "size": 7768,
+      "sha256": "b9b4ad38df40c0a11d5b28e9fa1d1381192f1bdb6e2dc1f9c263faa229322e6f"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924043",
+      "role": "matrix",
+      "name": "GSM5924043_frozen_a_3_filtered_feature_bc_matrix.h5",
+      "size": 7646364,
+      "sha256": "3daaed2af6f721269ad5a2b75caf40f0615bfbbaa45e86c2c8afba558bee1d09"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924043",
+      "role": "positions",
+      "name": "GSM5924043_frozen_a_3_tissue_positions_list.csv.gz",
+      "size": 61022,
+      "sha256": "2a09e67e8dddb7bc2552ebfc312ff41f3375774a68e74a227c421779cc79116e"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924044",
+      "role": "annotation",
+      "name": "GSM5924044_frozen_a_15_TLS_annotation.csv.gz",
+      "size": 7474,
+      "sha256": "f3696860bd5b21ca7250f9dff173e5b47cab62f8d4b93edb7770e7c7339b3944"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924044",
+      "role": "matrix",
+      "name": "GSM5924044_frozen_a_15_filtered_feature_bc_matrix.h5",
+      "size": 12809862,
+      "sha256": "f24bb58999a2320364f320f18fdc5fdbace800aa4510685f1b52b2a36d229059"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924044",
+      "role": "positions",
+      "name": "GSM5924044_frozen_a_15_tissue_positions_list.csv.gz",
+      "size": 58465,
+      "sha256": "e7bc46fa18a12235d60bd6db3a2be6d85ae3b26a3ba5a02d0402beb4d64be276"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924045",
+      "role": "annotation",
+      "name": "GSM5924045_frozen_a_17_TLS_annotation.csv.gz",
+      "size": 9452,
+      "sha256": "ad999e0bb5eb1696b1e746002cf2ddb65ff9c133d34452e200a2a8faecf1124c"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924045",
+      "role": "matrix",
+      "name": "GSM5924045_frozen_a_17_filtered_feature_bc_matrix.h5",
+      "size": 9103504,
+      "sha256": "e6840498bfcb046fb91ffe16268962ac3d20c48be7aec40ccdb6d99fa387237b"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924045",
+      "role": "positions",
+      "name": "GSM5924045_frozen_a_17_tissue_positions_list.csv.gz",
+      "size": 59302,
+      "sha256": "e939e963db94b46b869662655bf8b4ceafc2249922ee7935c05c9de0a256aee1"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924046",
+      "role": "annotation",
+      "name": "GSM5924046_frozen_b_1_TLS_annotation.csv.gz",
+      "size": 11375,
+      "sha256": "92657a5140cfad62976afef5c5b0aa0c5414537301d37de3a90927e7bed32184"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924046",
+      "role": "matrix",
+      "name": "GSM5924046_frozen_b_1_filtered_feature_bc_matrix.h5",
+      "size": 13537403,
+      "sha256": "e6c3db40beb92476ada06a08c3296c519e12aed6406393cda8782ebc113be92c"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924046",
+      "role": "positions",
+      "name": "GSM5924046_frozen_b_1_tissue_positions_list.csv.gz",
+      "size": 53618,
+      "sha256": "449a0301c737524abe440788174b98b88d99f07fc366c7ac11a48dfd6d8d00f9"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924047",
+      "role": "annotation",
+      "name": "GSM5924047_frozen_b_7_TLS_annotation.csv.gz",
+      "size": 13123,
+      "sha256": "85266750117839debce5e61ca9e74ac317216e074731212443c7092a616f4696"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924047",
+      "role": "matrix",
+      "name": "GSM5924047_frozen_b_7_filtered_feature_bc_matrix.h5",
+      "size": 14481775,
+      "sha256": "8f7c60fdab1eccd7458e330f6fc24d61efa133220c3afa4670fea8ac183b0e15"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924047",
+      "role": "positions",
+      "name": "GSM5924047_frozen_b_7_tissue_positions_list.csv.gz",
+      "size": 55718,
+      "sha256": "8fe618380f37633ba5a4a50ce94b037686dad4dceddb98d6f97027f2c232e673"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924048",
+      "role": "annotation",
+      "name": "GSM5924048_frozen_b_13_TLS_annotation.csv.gz",
+      "size": 9734,
+      "sha256": "40a26f0779b78255922737a390bdab771dde377b4efafa0d168b661067d46c24"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924048",
+      "role": "matrix",
+      "name": "GSM5924048_frozen_b_13_filtered_feature_bc_matrix.h5",
+      "size": 8413170,
+      "sha256": "34e1b766155a71ad571064fd2c8de01301b98ad3b2b7d0a92bacb60a03bb3b0d"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924048",
+      "role": "positions",
+      "name": "GSM5924048_frozen_b_13_tissue_positions_list.csv.gz",
+      "size": 54465,
+      "sha256": "56182c4bf685250b32ac470387765c10231332cc3462674e90a282cd5c7bd11a"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924049",
+      "role": "annotation",
+      "name": "GSM5924049_frozen_b_18_TLS_annotation.csv.gz",
+      "size": 6842,
+      "sha256": "aadb89a2e32448df50fef3bc543d2a629574967e44b7279caa3698d66e44c4c3"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924049",
+      "role": "matrix",
+      "name": "GSM5924049_frozen_b_18_filtered_feature_bc_matrix.h5",
+      "size": 12033486,
+      "sha256": "b5ba918dd9b89ac6c9762ce16bb74897e057116bfb6a868648eeb0f64c2cc142"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924049",
+      "role": "positions",
+      "name": "GSM5924049_frozen_b_18_tissue_positions_list.csv.gz",
+      "size": 56917,
+      "sha256": "0e6983f74427697bb4ea342b82999d8e1227afa03efb012627575a1ae0b403eb"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924050",
+      "role": "annotation",
+      "name": "GSM5924050_frozen_c_2_TLS_annotation.csv.gz",
+      "size": 8169,
+      "sha256": "c911dd920db30f34c0cd03ced35b5bd8c5e15fecf377d66a917a0c4c521530a5"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924050",
+      "role": "matrix",
+      "name": "GSM5924050_frozen_c_2_filtered_feature_bc_matrix.h5",
+      "size": 2552548,
+      "sha256": "c126b77a6db3578d22a8985255d3a6a462b38bdaaf97e8f5332b698226a19a28"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924050",
+      "role": "positions",
+      "name": "GSM5924050_frozen_c_2_tissue_positions_list.csv.gz",
+      "size": 61177,
+      "sha256": "91b9188966fe4e4cf75fe5141ad6476500a1d5a54b489b97f13c711b37c6ed06"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924051",
+      "role": "annotation",
+      "name": "GSM5924051_frozen_c_5_TLS_annotation.csv.gz",
+      "size": 11746,
+      "sha256": "712159a6b410a6763ef1b5d32908c994008cbad576d869f31f65ef4a96bf0ff5"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924051",
+      "role": "matrix",
+      "name": "GSM5924051_frozen_c_5_filtered_feature_bc_matrix.h5",
+      "size": 6490998,
+      "sha256": "6e1603b594aed58322a829cd0d3e853f2e13596a052078fc9cfe7ad2bae875df"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924051",
+      "role": "positions",
+      "name": "GSM5924051_frozen_c_5_tissue_positions_list.csv.gz",
+      "size": 55467,
+      "sha256": "3cc82956cbfe7d91a849005d0660c5c6ac2da70b7a504221d930ac607c201579"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924052",
+      "role": "annotation",
+      "name": "GSM5924052_frozen_c_23_TLS_annotation.csv.gz",
+      "size": 14765,
+      "sha256": "535e4c4cd4dc2ada7ba7aa31bb19ea8c4d40d7008d4bae188e7c642a84b771c8"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924052",
+      "role": "matrix",
+      "name": "GSM5924052_frozen_c_23_filtered_feature_bc_matrix.h5",
+      "size": 7396310,
+      "sha256": "3e090485217aebcf34e4531a49b85d6fb09a36aaeb5dd2aa6e3bdce754691216"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924052",
+      "role": "positions",
+      "name": "GSM5924052_frozen_c_23_tissue_positions_list.csv.gz",
+      "size": 53726,
+      "sha256": "a08dd60a2dd02a57b05ae9bdb3090f9a64d4234427b2ea6e85f20b3c2b55acb6"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924053",
+      "role": "annotation",
+      "name": "GSM5924053_frozen_c_57_TLS_annotation.csv.gz",
+      "size": 6552,
+      "sha256": "7054251d0073fef174dba3b0b631f746b637da012dbe27282fc64b3cfc55b76c"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924053",
+      "role": "matrix",
+      "name": "GSM5924053_frozen_c_57_filtered_feature_bc_matrix.h5",
+      "size": 3641041,
+      "sha256": "924039866fe7000f4b328974df4c09d354d298369b9df53a0ea50e3c794fe9b5"
+    },
+    {
+      "series": "GSE175540",
+      "sample": "GSM5924053",
+      "role": "positions",
+      "name": "GSM5924053_frozen_c_57_tissue_positions_list.csv.gz",
+      "size": 53921,
+      "sha256": "196c999ac80f7b8b3f93492f666b31006abec7fdecb88e54f521c5ff0b0e367e"
+    },
+    {
+      "series": "GSE271675",
+      "sample": "GSM8381648",
+      "role": "nuclei",
+      "name": "GSM8381648_mu_concat_processed_wnn_23062022_prospect_annotations_032022-scanpy_122023_03122023.csv.gz",
+      "size": 75293378,
+      "sha256": "e4433cfc2759f7c49ea674a886d8f23f10e38cfabeee4fab353344080577a3a7"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440294",
+      "role": "annotation",
+      "name": "GSM8440294_P_1_TLS_annotation.csv.gz",
+      "size": 8019,
+      "sha256": "0471a5f997caf5fb6f813c9bfb093e805e09fa3ced2f28533962efeef33b7739"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440294",
+      "role": "matrix",
+      "name": "GSM8440294_P_1_filtered_feature_bc_matrix.h5",
+      "size": 2552548,
+      "sha256": "c126b77a6db3578d22a8985255d3a6a462b38bdaaf97e8f5332b698226a19a28"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440294",
+      "role": "positions",
+      "name": "GSM8440294_P_1_tissue_positions_list.csv.gz",
+      "size": 61170,
+      "sha256": "721a97c39ff063966f878300a02a439bd590faf1b2b6a46ffdc0a46419451376"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440295",
+      "role": "annotation",
+      "name": "GSM8440295_P_2_TLS_annotation.csv.gz",
+      "size": 26109,
+      "sha256": "fa9efb3023ef23bb131979a3af0b41588c382010ab960ff9dbda1183f9a7bfba"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440295",
+      "role": "matrix",
+      "name": "GSM8440295_P_2_filtered_feature_bc_matrix.h5",
+      "size": 29467852,
+      "sha256": "151cee3d820e389a3312ac740b04c4f351adf4a6a04a4ee50e99d6de5e61b683"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440295",
+      "role": "positions",
+      "name": "GSM8440295_P_2_tissue_positions_list.csv.gz",
+      "size": 56385,
+      "sha256": "d1a853b6f3934b2003310a9b8616b3f1037fd9158e6ce2dbe31b1750d9311435"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440296",
+      "role": "annotation",
+      "name": "GSM8440296_P_3_TLS_annotation.csv.gz",
+      "size": 21530,
+      "sha256": "2ee6858880833d9703d79160629bb7f23a164ac705cbca19712712b88f9406f0"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440296",
+      "role": "matrix",
+      "name": "GSM8440296_P_3_filtered_feature_bc_matrix.h5",
+      "size": 20470653,
+      "sha256": "8b8b43ddb622d0d3d1df971198c0830045b91d37955afdac8d90372cb9f00d7a"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440296",
+      "role": "positions",
+      "name": "GSM8440296_P_3_tissue_positions_list.csv.gz",
+      "size": 58409,
+      "sha256": "a4d70f670bbdb319e28d54cea8d95b63ecb912989dfc8d5c9ac323aee0512098"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440297",
+      "role": "annotation",
+      "name": "GSM8440297_P_4_TLS_annotation.csv.gz",
+      "size": 11700,
+      "sha256": "1d0580e62e12581cd2cd14dde1ae063499f1374fe2e2857b7b3319c6f6106f26"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440297",
+      "role": "matrix",
+      "name": "GSM8440297_P_4_filtered_feature_bc_matrix.h5",
+      "size": 6490998,
+      "sha256": "6e1603b594aed58322a829cd0d3e853f2e13596a052078fc9cfe7ad2bae875df"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440297",
+      "role": "positions",
+      "name": "GSM8440297_P_4_tissue_positions_list.csv.gz",
+      "size": 55460,
+      "sha256": "31acb057e17727a28fd3626d0a8a05c9eb3e93056890cb06ce03bb0b0312c576"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440298",
+      "role": "annotation",
+      "name": "GSM8440298_P_5_TLS_annotation.csv.gz",
+      "size": 27234,
+      "sha256": "684cab61ef66f0af00196a976ce15a5c4f90a83bb4d210378a74e058ad8fa56b"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440298",
+      "role": "matrix",
+      "name": "GSM8440298_P_5_filtered_feature_bc_matrix.h5",
+      "size": 26670191,
+      "sha256": "4971e6b50312b8c71571670d63a21c7c59b4f3f23a5d6d2f27f39c665db6e9d2"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440298",
+      "role": "positions",
+      "name": "GSM8440298_P_5_tissue_positions_list.csv.gz",
+      "size": 53172,
+      "sha256": "9fe2d0759afa3bc433b8383e56c9601ce53c2f9608e661455e1e55f97af9217a"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440299",
+      "role": "annotation",
+      "name": "GSM8440299_P_6_TLS_annotation.csv.gz",
+      "size": 27106,
+      "sha256": "0106ac9e161e28fbd856f1169ba3ba758273f0a28a2dee811df8fa7f13601932"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440299",
+      "role": "matrix",
+      "name": "GSM8440299_P_6_filtered_feature_bc_matrix.h5",
+      "size": 15078038,
+      "sha256": "2d08971a5778475cfe0887303729da8e69e86cde1f1c40a796ce569bd0fbf7ed"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440299",
+      "role": "positions",
+      "name": "GSM8440299_P_6_tissue_positions_list.csv.gz",
+      "size": 55685,
+      "sha256": "eeb34083346ef675803d764d1728750c074b5c6e7854a4dff0faa40b7e94df1b"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440300",
+      "role": "annotation",
+      "name": "GSM8440300_P_7_TLS_annotation.csv.gz",
+      "size": 14816,
+      "sha256": "1251b80fa691d3cd5ad3d4ccb5438975abccc4241b31e7f5203b38da25b67c85"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440300",
+      "role": "matrix",
+      "name": "GSM8440300_P_7_filtered_feature_bc_matrix.h5",
+      "size": 7396310,
+      "sha256": "3e090485217aebcf34e4531a49b85d6fb09a36aaeb5dd2aa6e3bdce754691216"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440300",
+      "role": "positions",
+      "name": "GSM8440300_P_7_tissue_positions_list.csv.gz",
+      "size": 53718,
+      "sha256": "95a37fa39896e2d67f911380351305af17183e22e370d5b70852b499eecb2d38"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440301",
+      "role": "annotation",
+      "name": "GSM8440301_P_8_TLS_annotation.csv.gz",
+      "size": 18303,
+      "sha256": "acfb2d8eb8416d71c3c93dea9fdb1e4034d8563e1b4a27cbf625b57d6f1b44fc"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440301",
+      "role": "matrix",
+      "name": "GSM8440301_P_8_filtered_feature_bc_matrix.h5",
+      "size": 15254378,
+      "sha256": "920c351e46eacc8c8442c3957342d610ef73295501179d9dc6f3f59bbba5785e"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440301",
+      "role": "positions",
+      "name": "GSM8440301_P_8_tissue_positions_list.csv.gz",
+      "size": 55465,
+      "sha256": "ab7888817371e6d87175c7771e6044e05e58b63f1f98487e8578145fa018f3ab"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440302",
+      "role": "matrix",
+      "name": "GSM8440302_P_9_filtered_feature_bc_matrix.h5",
+      "size": 3641041,
+      "sha256": "924039866fe7000f4b328974df4c09d354d298369b9df53a0ea50e3c794fe9b5"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440302",
+      "role": "positions",
+      "name": "GSM8440302_P_9_tissue_positions_list.csv.gz",
+      "size": 53913,
+      "sha256": "7aeadc9cca5b2f0bcc2c80949c56bc2dd88269147b5964f327875d97a63f7102"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440303",
+      "role": "annotation",
+      "name": "GSM8440303_P_10_TLS_annotation.csv.gz",
+      "size": 26310,
+      "sha256": "dfe6ccf60a39434a502cc2f9c84852c8b00d8c2226071e713c43e040f8851cc0"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440303",
+      "role": "matrix",
+      "name": "GSM8440303_P_10_filtered_feature_bc_matrix.h5",
+      "size": 11679373,
+      "sha256": "bf4cb63db0ac848cdedfc88f31db59c62e3939d1711997b4500a377650f58603"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440303",
+      "role": "positions",
+      "name": "GSM8440303_P_10_tissue_positions_list.csv.gz",
+      "size": 56903,
+      "sha256": "b3f973dd13925c5ad314c5dbffa814f6eb4e7c18857e21dd4e299ab66a74ee75"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440304",
+      "role": "annotation",
+      "name": "GSM8440304_P_11_TLS_annotation.csv.gz",
+      "size": 27156,
+      "sha256": "d23fde0ab56ccfc2b5ec8496a647ea32881ace5c094e0583225fd616def89591"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440304",
+      "role": "matrix",
+      "name": "GSM8440304_P_11_filtered_feature_bc_matrix.h5",
+      "size": 30957722,
+      "sha256": "ca4e3aed4595f30ee1ed25c9e2d5189a73fb9720944786d0bad3df41a2647339"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440304",
+      "role": "positions",
+      "name": "GSM8440304_P_11_tissue_positions_list.csv.gz",
+      "size": 67702,
+      "sha256": "c0c51d6873cab983600043935d01621dbddb91aa91bf6989f9ad0d4a82dcb6d0"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440305",
+      "role": "annotation",
+      "name": "GSM8440305_P_12_TLS_annotation.csv.gz",
+      "size": 26206,
+      "sha256": "1dd63bddc9f7645bb60f18ca0c64faf4d7294bd86821d9d5d18ec5e6c2ee594b"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440305",
+      "role": "matrix",
+      "name": "GSM8440305_P_12_filtered_feature_bc_matrix.h5",
+      "size": 16453964,
+      "sha256": "66318b82f8ba722fb02ff08a36bca1d7cb0925ac26399c2a802a74fb238f50c4"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440305",
+      "role": "positions",
+      "name": "GSM8440305_P_12_tissue_positions_list.csv.gz",
+      "size": 66617,
+      "sha256": "9f520f8e4e16a00ccf06afefb657f411de457945beb4c5c3b07bcf0f1d129786"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440306",
+      "role": "annotation",
+      "name": "GSM8440306_P_13_TLS_annotation.csv.gz",
+      "size": 25570,
+      "sha256": "eda4f26ce5bace1dc1cac1bfa0032b21e48a9001776a55b70616a97795850087"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440306",
+      "role": "matrix",
+      "name": "GSM8440306_P_13_filtered_feature_bc_matrix.h5",
+      "size": 16566264,
+      "sha256": "f4b3a51153a279b7c1e66f5bfeaa67564c842741a76ad895c5ae99ce9994e38c"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440306",
+      "role": "positions",
+      "name": "GSM8440306_P_13_tissue_positions_list.csv.gz",
+      "size": 63262,
+      "sha256": "e906455814535d8fa278f191e8173004ba8cf6288082fd9cd200be0bb70e4c6e"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440307",
+      "role": "annotation",
+      "name": "GSM8440307_P_14_TLS_annotation.csv.gz",
+      "size": 20293,
+      "sha256": "e087f5bb8e25efd646c5be16cba1adc095e9aebe9f6b758bf5e28c45f169a499"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440307",
+      "role": "matrix",
+      "name": "GSM8440307_P_14_filtered_feature_bc_matrix.h5",
+      "size": 11548829,
+      "sha256": "0ebf8b76342b860e1f45958136b41eb0b756375541a7f09a77d8eb819a1dc4f9"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440307",
+      "role": "positions",
+      "name": "GSM8440307_P_14_tissue_positions_list.csv.gz",
+      "size": 53995,
+      "sha256": "d28ee490f4e87701cfead636c5e0f96c86c64078d4f687263204ac1ec79b0492"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440308",
+      "role": "annotation",
+      "name": "GSM8440308_P_15_TLS_annotation.csv.gz",
+      "size": 28234,
+      "sha256": "7a88b10722871671560391edcfeed4dbf728a2851dcbeb636a9d36d9bbe657b1"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440308",
+      "role": "matrix",
+      "name": "GSM8440308_P_15_filtered_feature_bc_matrix.h5",
+      "size": 18247630,
+      "sha256": "0130054e6fecac439e7d5f0e9cdbcd7023a6d29c2b53e196685fc7870d612c11"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440308",
+      "role": "positions",
+      "name": "GSM8440308_P_15_tissue_positions_list.csv.gz",
+      "size": 62409,
+      "sha256": "03be948e02bceaa40052a960332c5a8426385fc3b6d73328649bbb13824de8a4"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440309",
+      "role": "annotation",
+      "name": "GSM8440309_P_16_TLS_annotation.csv.gz",
+      "size": 25959,
+      "sha256": "9afe4c2082fa74534da8c3b9822c9cddf36616c40276a41d1a615233cd6a2432"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440309",
+      "role": "matrix",
+      "name": "GSM8440309_P_16_filtered_feature_bc_matrix.h5",
+      "size": 6322687,
+      "sha256": "c405432e3ef1a09ce5627a48dd1e2f9ac70b51fa083018dabb060ba98cb74148"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440309",
+      "role": "positions",
+      "name": "GSM8440309_P_16_tissue_positions_list.csv.gz",
+      "size": 67032,
+      "sha256": "78bc30f49d54d68b817366bc9acfc7a756ba309e88f98f508efa65bbe12c21b8"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440310",
+      "role": "annotation",
+      "name": "GSM8440310_P_17_TLS_annotation.csv.gz",
+      "size": 27001,
+      "sha256": "6ca8c49ef05bf0ad1c3751e07def99e1d2fe2e37a3814bed6facbbfedb2a8a4f"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440310",
+      "role": "matrix",
+      "name": "GSM8440310_P_17_filtered_feature_bc_matrix.h5",
+      "size": 13534088,
+      "sha256": "908510454d6857a2312d487d88e94226b98587c7e71c2009c5969b6ea3677c6b"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440310",
+      "role": "positions",
+      "name": "GSM8440310_P_17_tissue_positions_list.csv.gz",
+      "size": 58567,
+      "sha256": "768d4b168f23f8e3628d3714490ae7982813abc38d0705dd66be179a83618ae6"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440311",
+      "role": "annotation",
+      "name": "GSM8440311_P_18_TLS_annotation.csv.gz",
+      "size": 24103,
+      "sha256": "08a6a31f8feee55a41041cc2ff22496f7749f19b5f0f8397455380ddfe283d7b"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440311",
+      "role": "matrix",
+      "name": "GSM8440311_P_18_filtered_feature_bc_matrix.h5",
+      "size": 19998564,
+      "sha256": "4cc93ebc752be67381b1374b12c2abc9c12317e9ceb02cdb2613e487e72d9bf4"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440311",
+      "role": "positions",
+      "name": "GSM8440311_P_18_tissue_positions_list.csv.gz",
+      "size": 54292,
+      "sha256": "ae0ec76e4aceb9ffb7c64586e5d8052ee9fd791f1617d8cfec5c049ea72a4a86"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440312",
+      "role": "annotation",
+      "name": "GSM8440312_P_19_TLS_annotation.csv.gz",
+      "size": 26886,
+      "sha256": "0e79194b4349195d9cc667e1ecd6f88f1ce6d7f9bf6b12dbdda9dd685ae6e591"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440312",
+      "role": "matrix",
+      "name": "GSM8440312_P_19_filtered_feature_bc_matrix.h5",
+      "size": 14859158,
+      "sha256": "bc0e673a96925f5ec35b702b936f4f62a03ccd3a6499e68fdc02bbb6f91f4080"
+    },
+    {
+      "series": "GSE273952",
+      "sample": "GSM8440312",
+      "role": "positions",
+      "name": "GSM8440312_P_19_tissue_positions_list.csv.gz",
+      "size": 66635,
+      "sha256": "2f6c596d4010a241f6d642ba0a024904a50fc362e6ddd72bfd5621c8de5394e7"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557980",
+      "role": "barcodes",
+      "name": "GSM8557980_TRNA_1_barcodes.tsv.gz",
+      "size": 22485,
+      "sha256": "35db464b70d1e9f990c99fe56aef586526d43137a56b4402a750e240c6d8cce0"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557980",
+      "role": "positions",
+      "name": "GSM8557980_TRNA_1_tissue_positions_list.csv.gz",
+      "size": 66104,
+      "sha256": "f6f2780e9cf294117c828c3a5ce987a128b0a8b37b040d235b39a52cae457a6d"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557981",
+      "role": "barcodes",
+      "name": "GSM8557981_TRNA_2_barcodes.tsv.gz",
+      "size": 12527,
+      "sha256": "3d17570b80e1dd2e0f26742feafe1a81bad37f29d8951acace278cbb01375ab2"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557981",
+      "role": "positions",
+      "name": "GSM8557981_TRNA_2_tissue_positions_list.csv.gz",
+      "size": 64545,
+      "sha256": "5f4306c822622448a460eb8fc2baab254c827940e9425c173cb5340a818234e8"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557982",
+      "role": "barcodes",
+      "name": "GSM8557982_TRNA_3_barcodes.tsv.gz",
+      "size": 19466,
+      "sha256": "74135d8f476e3daac8ffac35c215da0229463094ebe2eace951a38415f69f9c8"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557982",
+      "role": "positions",
+      "name": "GSM8557982_TRNA_3_tissue_positions_list.csv.gz",
+      "size": 62367,
+      "sha256": "5a83514633bee24e957ecf89d3f6192d2faa9e94a931e8dda17ff6dd8d54e599"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557983",
+      "role": "barcodes",
+      "name": "GSM8557983_TRNA_4_barcodes.tsv.gz",
+      "size": 11931,
+      "sha256": "463b98c76cbc27d9d1fef7ea15a98919e0ed209d43d547bf679be12817d324a2"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557983",
+      "role": "positions",
+      "name": "GSM8557983_TRNA_4_tissue_positions_list.csv.gz",
+      "size": 63980,
+      "sha256": "46dc9500d6a679ba39b220631ff8833f340553c955a00ec555d2a7890b96cc92"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557984",
+      "role": "barcodes",
+      "name": "GSM8557984_TRNA_5_barcodes.tsv.gz",
+      "size": 5935,
+      "sha256": "e05e621934050f758442945f5a41de3e7141ba1fcd615ea08f9d50889af333ae"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557984",
+      "role": "positions",
+      "name": "GSM8557984_TRNA_5_tissue_positions_list.csv.gz",
+      "size": 60383,
+      "sha256": "251a5c27f2d8f1085556f9c8c64f01f5230be01fe0f6db2c898c13c994990f51"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557985",
+      "role": "barcodes",
+      "name": "GSM8557985_TRNA_6_barcodes.tsv.gz",
+      "size": 27817,
+      "sha256": "51b24b0f8e4879bfddd0f5317112347d56b0fa0fce792376eb25143237373688"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557985",
+      "role": "positions",
+      "name": "GSM8557985_TRNA_6_tissue_positions_list.csv.gz",
+      "size": 64656,
+      "sha256": "e8fddf5e63dae54f2e98c746cc1d035d8fb49e66894b92b35ef0c267e6fc593f"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557986",
+      "role": "barcodes",
+      "name": "GSM8557986_TRNA_7_barcodes.tsv.gz",
+      "size": 12216,
+      "sha256": "3616f5cc9103daea1fdc2556e5dabfa8b63e21b0368d0b92448bd6dee8343c9b"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557986",
+      "role": "positions",
+      "name": "GSM8557986_TRNA_7_tissue_positions_list.csv.gz",
+      "size": 61480,
+      "sha256": "7f3fd181fc9b782a966d037b57edd3811a07ca7bb155351783b00273a0d75259"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557987",
+      "role": "barcodes",
+      "name": "GSM8557987_TRNA_8_barcodes.tsv.gz",
+      "size": 4491,
+      "sha256": "ab140c0000caec04ed30a1c38d3fc3d23abe5b094df30e06e339da76c2f7e00a"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557987",
+      "role": "positions",
+      "name": "GSM8557987_TRNA_8_tissue_positions_list.csv.gz",
+      "size": 64166,
+      "sha256": "ae206e9e3da27941e52bb761813ef00e1541ee9bca93b4a0c60922dc8e6ec74a"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557988",
+      "role": "barcodes",
+      "name": "GSM8557988_TRNA_9_barcodes.tsv.gz",
+      "size": 9517,
+      "sha256": "bef3507ef2613fbe30df0fee354dc6801b8072572560f903579e811d5916294b"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557988",
+      "role": "positions",
+      "name": "GSM8557988_TRNA_9_tissue_positions_list.csv.gz",
+      "size": 64044,
+      "sha256": "05d5b860e91b11572b009b320aea0beacd207918e30bc75a4156fee08c140625"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557989",
+      "role": "barcodes",
+      "name": "GSM8557989_TRNA_10_barcodes.tsv.gz",
+      "size": 7078,
+      "sha256": "ab1c9dae7a1aed8e3a931bbf073d2db66d5e141257a6d0a127676e93a36f9c55"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557989",
+      "role": "positions",
+      "name": "GSM8557989_TRNA_10_tissue_positions_list.csv.gz",
+      "size": 62154,
+      "sha256": "612948cba27f27fda01905290f9938f36585cc50571187f8e5d7ee9713f28348"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557990",
+      "role": "barcodes",
+      "name": "GSM8557990_TRNA_11_barcodes.tsv.gz",
+      "size": 25678,
+      "sha256": "092883e50823a8b3e6fff17839372a5221a40e7e4f5e372915fa51eab917c34d"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557990",
+      "role": "positions",
+      "name": "GSM8557990_TRNA_11_tissue_positions_list.csv.gz",
+      "size": 65551,
+      "sha256": "356f3faf248ee4991409cafc4e7844e6756139b871d9ac4ad0c27d653fc4c766"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557991",
+      "role": "barcodes",
+      "name": "GSM8557991_TRNA_12_barcodes.tsv.gz",
+      "size": 6548,
+      "sha256": "d285a4dca2f382be0c34be4fbfda45b755920c6943f43f2d0177f0225cf0469e"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557991",
+      "role": "positions",
+      "name": "GSM8557991_TRNA_12_tissue_positions_list.csv.gz",
+      "size": 61488,
+      "sha256": "25fe27d7cf87180bcc92006421747ff9673adfc71e9e92144b55b0482fabd16f"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557992",
+      "role": "barcodes",
+      "name": "GSM8557992_TRNA_13_barcodes.tsv.gz",
+      "size": 10751,
+      "sha256": "238dfb4fbd51c431393832ace257a1738da39fad48b3f855d0fec1787fb3644b"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557992",
+      "role": "positions",
+      "name": "GSM8557992_TRNA_13_tissue_positions_list.csv.gz",
+      "size": 66715,
+      "sha256": "9bc026f9f5d5d96cbd2d5968067cc2d0559b19209a3c23b7ce4423cd99db83d5"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557993",
+      "role": "barcodes",
+      "name": "GSM8557993_TRNA_14_barcodes.tsv.gz",
+      "size": 13093,
+      "sha256": "4d16d483d11b9ea8633e6ac3995650f409e8bbe902e77fd702ad6abe004a6472"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557993",
+      "role": "positions",
+      "name": "GSM8557993_TRNA_14_tissue_positions_list.csv.gz",
+      "size": 62636,
+      "sha256": "3fbcb3b2a6920b60b5a8dd9a41179d36c89d04cdcd9496d8580f7c69bfe94eeb"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557994",
+      "role": "barcodes",
+      "name": "GSM8557994_TRNA_15_barcodes.tsv.gz",
+      "size": 10434,
+      "sha256": "125dddbe1402387c7d4c10b44151384899811145c1210c224ba7d326b95deed4"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557994",
+      "role": "positions",
+      "name": "GSM8557994_TRNA_15_tissue_positions_list.csv.gz",
+      "size": 63166,
+      "sha256": "50c0e3ba737f6692b218a2323f3c9eed1d4a4e8c4997392de7fd414e9524d948"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557995",
+      "role": "barcodes",
+      "name": "GSM8557995_TRNA_16_barcodes.tsv.gz",
+      "size": 15793,
+      "sha256": "71c711f69395f0b748cba85a53a3888462e3c3d59542b86fdad9ac9f5edcd4fc"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557995",
+      "role": "positions",
+      "name": "GSM8557995_TRNA_16_tissue_positions_list.csv.gz",
+      "size": 62275,
+      "sha256": "e16fc6b894a9d6b2477d202c6a3a822c8e9ca3710258e3dbab7c64625e492540"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557996",
+      "role": "barcodes",
+      "name": "GSM8557996_TRNA_17_barcodes.tsv.gz",
+      "size": 26741,
+      "sha256": "35c972086223c73868bfd03c466224f550df121e6e4667a0b38baadf4a705a9d"
+    },
+    {
+      "series": "GSE278936",
+      "sample": "GSM8557996",
+      "role": "positions",
+      "name": "GSM8557996_TRNA_17_tissue_positions_list.csv.gz",
+      "size": 62038,
+      "sha256": "867a7bf36951bd89e9e5e4ce255d9e92cf62c77541bb93ae67a257cebf99876c"
+    }
+  ],
+  "sources": [
+    {
+      "accession": "GSE273952",
+      "kind": "inventory",
+      "size": 14911,
+      "sha256": "0672e40cf7914096066b8ba7c3737861b6078e0f9aaf4e9434cd0cab90f47595"
+    },
+    {
+      "accession": "GSE273952",
+      "kind": "series",
+      "size": 4980,
+      "sha256": "87b7af2ca68f2a8b618dbc1e8bee353753c0e26de9a118116dfda3b5dc66bd35"
+    },
+    {
+      "accession": "GSE175540",
+      "kind": "inventory",
+      "size": 18196,
+      "sha256": "e60690304c0ef7cadcc74d9b71003ef4920288755dc392bc0bdfaa7c1b17fa59"
+    },
+    {
+      "accession": "GSE175540",
+      "kind": "series",
+      "size": 3571,
+      "sha256": "d9c10961936573af87b33b168ea60a55c6ab27a9bebd296f27a35a3ed98508af"
+    },
+    {
+      "accession": "GSE271675",
+      "kind": "inventory",
+      "size": 65146,
+      "sha256": "c5d7071b08c8f00263a4032b72ee9f63eaef91932600145a950e77dd48b0c15c"
+    },
+    {
+      "accession": "GSE271675",
+      "kind": "series",
+      "size": 10391,
+      "sha256": "781437c8ba0547943d71a50f12948653e29abe577c821cc54aebcf21c153f952"
+    },
+    {
+      "accession": "GSE278936",
+      "kind": "inventory",
+      "size": 27936,
+      "sha256": "052c1bfbe0a5c6100510025de8ccf4720bc0eddd66faead56e8ac5b7dd06d5ed"
+    },
+    {
+      "accession": "GSE278936",
+      "kind": "series",
+      "size": 6194,
+      "sha256": "02a61a72a74e60c651804f758a7adffb056e32ffd0a5a8f2c719264b3b94511d"
+    },
+    {
+      "accession": "GSE159673",
+      "kind": "inventory",
+      "size": 1486,
+      "sha256": "5d00e991f2a9e836d793353fd640be502a0b0b21f1aa9f618cafbbcd24b522b5"
+    },
+    {
+      "accession": "GSE159673",
+      "kind": "series",
+      "size": 3329,
+      "sha256": "248e0e9b7ce0c2b3d4cffab3d231eb25ba8e2b02ee09122d294d505d24c5ca71"
+    },
+    {
+      "accession": "GSE181062",
+      "kind": "inventory",
+      "size": 1596,
+      "sha256": "014622135a88f6e1a3be3bfbcef416c764c4cc1d71c84a749c01af862d4de320"
+    },
+    {
+      "accession": "GSE181062",
+      "kind": "series",
+      "size": 6562,
+      "sha256": "b8f88939af5650a00d425e7f2274cf9653f2f6831ca6b7f2f99abdfaad159872"
+    },
+    {
+      "accession": "8373756",
+      "kind": "record",
+      "size": 88201,
+      "sha256": "f75e0b12f31a27ec6fff17906ed5c159dde68f3bcb2471fb59eafd4918de8183"
+    },
+    {
+      "accession": "14620362",
+      "kind": "record",
+      "size": 88778,
+      "sha256": "9149cd29ff657a4f9fc9573cac2d37c0f67bdecb5ed4a55bdf121263f2164e47"
+    }
+  ],
+  "prostate_specimens": {
+    "count": 38,
+    "sha256": "9daa61b64517e07361c113a1120c886c8b2cd5f47686a1aaaea2920058a14f81"
+  }
+}

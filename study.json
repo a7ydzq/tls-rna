@@ -1,0 +1,90 @@
+{
+  "title": "Projecting B-Cell Chromatin States onto Spatial Transcriptomes Requires an RNA Baseline",
+  "source": {
+    "sha256": "e81622196cddfbd86e6398b9431010e737a3a56f226100534bd5eb54b6683e2c",
+    "pages": 22,
+    "appendix": "A, p. 22"
+  },
+  "domain": {
+    "value": "Spatial immunology of tertiary lymphoid structures in clear cell renal cell carcinoma",
+    "location": "pp. 1–4, Table 1"
+  },
+  "framework": {
+    "published": "NumPy default random generator, §2.4",
+    "engineering": "Python, NumPy, h5py and SciPy for analysis. PyTorch only for the separate numerical training control."
+  },
+  "compute": {
+    "location": "§2.2",
+    "matrix_access": "The reader sums sparse columns in blocks and retains the rows needed by the RNA panels."
+  },
+  "settings": {
+    "location": "pp. 4–6, 15, 22",
+    "protocol": "code/follicle_review/sections.yaml",
+    "selection": "Within-section rankings use the full tissue. The reported comparisons have no training split, fitted weights or optimizer.",
+    "control": "The separate software check uses the settings in code/follicle_review/control.yaml."
+  },
+  "scope": {
+    "location": "§4.4 and Fig. 5, pp. 14–15, and the source statement on p. 16",
+    "numbered_equations": 1,
+    "public_study_code": "Study scripts, digests and reference tests are described as available to reviewers on request. The linked pan-cancer atlas is a separate study.",
+    "subject_units": "No cross-cancer pooling, inferred accessibility, clinical prediction or treatment effect. Spots and components are not independent patients.",
+    "source_declaration": "The manuscript describes a set of 44 archived software tests. Their source and original outputs were not supplied. The checks in this distribution were run separately."
+  },
+  "resources": [
+    [
+      "GSE273952",
+      "2026-10-07",
+      "Maturity comparisons and review, §§2.1–2.3"
+    ],
+    [
+      "GSE175540",
+      "2022-04-19",
+      "Overlap and explicit binary prevalence, §2.1"
+    ],
+    [
+      "GSE271675",
+      "2026-01-13",
+      "Primary tumor nuclei in GSM8381648, Table 1"
+    ],
+    [
+      "GSE278936",
+      "2025-01-28",
+      "Untreated primary coordinate audit, Table 1"
+    ],
+    [
+      "GSE159673",
+      "2024-01-29",
+      "Tonsil context only"
+    ],
+    [
+      "GSE181062",
+      "2022-08-02",
+      "Kidney context only"
+    ],
+    [
+      "8373756",
+      "2.0",
+      "Tonsil context only, CC BY 4.0"
+    ],
+    [
+      "14620362",
+      "v1",
+      "Localization context only, CC BY 4.0"
+    ]
+  ],
+  "resource_notes": "Table 1 and pp. 16–22. Dates identify the last update in GEO series metadata. Public GEO records checked here do not specify a series license. Zenodo versions and terms are from their record pages. Accession links are in dataset_urls.txt.",
+  "engineering_defaults": {
+    "RNA": "Float64 arithmetic, sum only RNA features, retain empty libraries with zero panel scores, reject duplicate target symbols. Zero variance gives a constant standardized coordinate of zero.",
+    "differences": "Group-size-minus-one weights for the pooled sample variances. Undefined SMD for zero pooled spread. Other variance pooling requires an explicit override.",
+    "review": "Array row then column in ascending order. Sample SD for combined panels. A common permutation within each of 500 draws covers all three budgets.",
+    "reference": "Use broad_clusters_122023 and RNA:pat_clust_putative_annotations. Strip the SubSample suffix on two lymph-node specimen names before exclusion.",
+    "uncertainty": "95% interval. Fisher approximation includes the two rejection tails.",
+    "verification": "Linear pairwise margin on two standardized P-1 covariates with mean softplus loss, full batch and SGD. CPU only. No neural training configuration was reported."
+  },
+  "measured_inputs": {
+    "renal": "Read 19 GSE273952 and 24 GSE175540 filtered H5 matrices. Check barcode identity and report RNA library sizes for every section. Compute contrasts only for dual-label GSE273952 sections.",
+    "overlap": "Use decompressed coordinate SHA-256 and measured matrix length. Check equal matrix contents separately as a diagnostic.",
+    "reference": "Check the number and aggregate SHA-256 digest of the 38 specimen names against GSE271675. Validate the 17 untreated sections against GSE278936 sample titles.",
+    "role_limits": "The four background records do not contribute any study rows. Additional input checks do not define a new endpoint."
+  }
+}

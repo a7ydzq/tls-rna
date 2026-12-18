@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools==81.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "follicle-review"
+version = "1.1.1"
+description = "Projecting B-Cell Chromatin States onto Spatial Transcriptomes Requires an RNA Baseline"
+requires-python = ">=3.12"
+dependencies = [
+  "numpy==2.4.3", "scipy==1.17.1", "h5py==3.16.0",
+  "omegaconf==2.3.0", "matplotlib==3.10.8"
+]
+
+[project.optional-dependencies]
+control = ["torch==2.11.0"]
+checks = ["pytest==9.0.3", "ruff==0.15.13", "black==26.5.1", "isort==8.0.1", "mypy==2.1.0"]
+
+[project.scripts]
+follicle-review = "follicle_review.command:main"
+
+[tool.setuptools]
+packages = ["follicle_review"]
+
+[tool.setuptools.package-data]
+follicle_review = ["*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["checks"]
+addopts = "-p no:cacheprovider"
+pythonpath = ["."]
+
+[tool.black]
+line-length = 96
+target-version = ["py312"]
+
+[tool.isort]
+profile = "black"
+line_length = 96
+
+[tool.ruff]
+line-length = 96
+target-version = "py312"
+
+[tool.mypy]
+strict = true
+python_version = "3.12"
+
+[[tool.mypy.overrides]]
+module = ["scipy.*","h5py.*"]
+ignore_missing_imports = true
